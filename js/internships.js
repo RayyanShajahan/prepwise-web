@@ -841,7 +841,7 @@
             <div>
               <div class="intern-company-row">
                 <span class="intern-company-name">${escapeHtml(item.company)}</span>
-                <span class="tier-badge ${tierBadgeClass}">${tierLabel}</span>
+                <span class="tier-badge ${tierBadgeClass}">${escapeHtml(tierLabel)}</span>
               </div>
               <span class="intern-source-tag">${escapeHtml(item.sourceTag)}</span>
             </div>

@@ -268,8 +268,8 @@
       <div class="question-card">
         <div class="question-meta" style="align-items:center; justify-content:space-between;">
           <div style="display:flex; gap:8px; align-items:center;">
-            <span class="tag ${levelMeta.class}">${levelMeta.label}</span>
-            <span class="text-xs text-muted">${q.category || q.category_name || 'General'}</span>
+            <span class="tag ${escapeHtml(levelMeta.class)}">${escapeHtml(levelMeta.label)}</span>
+            <span class="text-xs text-muted">${escapeHtml(q.category || q.category_name || 'General')}</span>
           </div>
           <span style="font-size:0.75rem; color:var(--color-text-muted); font-weight:600;">#Q${index + 1}</span>
         </div>
