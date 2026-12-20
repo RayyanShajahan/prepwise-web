@@ -1,0 +1,416 @@
+{
+ "id": "gate-da-2027",
+ "exam": "GATE",
+ "paper": "DA",
+ "year": 2027,
+ "title": "Data Science and Artificial Intelligence",
+ "organiser": "IIT Madras",
+ "source": {
+  "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/DA_GATE2027_Syllabus.pdf",
+  "page": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+  "fileDate": "2026-11-09",
+  "verified": "2026-12-10"
+ },
+ "examDates": [
+  "2027-02-06",
+  "2027-02-07",
+  "2027-02-13",
+  "2027-02-14",
+  "2027-02-20",
+  "2027-02-21"
+ ],
+ "examDatesSource": "https://gate2027.iitm.ac.in/important_dates",
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Probability and Statistics",
+   "officialText": "Counting (permutation and combinations), probability axioms, Sample space, events, independent events, mutually exclusive events, marginal, conditional and joint probability, Bayes Theorem, conditional expectation and variance, mean, median, mode and standard deviation, correlation, and covariance, random variables, discrete random variables and probability mass functions, uniform, Bernoulli, binomial distribution, Continuous random variables and probability distribution function, uniform, exponential, Poisson, normal, standard normal, t-distribution, chi-squared distributions, cumulative distribution function, Conditional PDF, Central limit theorem, confidence interval, z-test, t-test, chi-squared test.",
+   "topics": [
+    {
+     "id": "s1-t1",
+     "title": "Counting (permutation and combinations)"
+    },
+    {
+     "id": "s1-t2",
+     "title": "probability axioms"
+    },
+    {
+     "id": "s1-t3",
+     "title": "Sample space, events, independent events, mutually exclusive events"
+    },
+    {
+     "id": "s1-t4",
+     "title": "marginal, conditional and joint probability"
+    },
+    {
+     "id": "s1-t5",
+     "title": "Bayes Theorem"
+    },
+    {
+     "id": "s1-t6",
+     "title": "conditional expectation and variance"
+    },
+    {
+     "id": "s1-t7",
+     "title": "mean, median, mode and standard deviation"
+    },
+    {
+     "id": "s1-t8",
+     "title": "correlation, and covariance"
+    },
+    {
+     "id": "s1-t9",
+     "title": "random variables"
+    },
+    {
+     "id": "s1-t10",
+     "title": "discrete random variables and probability mass functions"
+    },
+    {
+     "id": "s1-t11",
+     "title": "uniform, Bernoulli, binomial distribution"
+    },
+    {
+     "id": "s1-t12",
+     "title": "Continuous random variables and probability distribution function"
+    },
+    {
+     "id": "s1-t13",
+     "title": "uniform, exponential, Poisson, normal, standard normal, t-distribution, chi-squared distributions"
+    },
+    {
+     "id": "s1-t14",
+     "title": "cumulative distribution function"
+    },
+    {
+     "id": "s1-t15",
+     "title": "Conditional PDF"
+    },
+    {
+     "id": "s1-t16",
+     "title": "Central limit theorem"
+    },
+    {
+     "id": "s1-t17",
+     "title": "confidence interval"
+    },
+    {
+     "id": "s1-t18",
+     "title": "z-test, t-test, chi-squared test"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Linear Algebra",
+   "officialText": "Vector space, subspaces, linear dependence and independence of vectors, matrices, projection matrix, orthogonal matrix, idempotent matrix, partition matrix and their properties, quadratic forms, systems of linear equations and solutions; Gaussian elimination, eigenvalues and eigenvectors, determinant, rank, nullity, projections, LU decomposition, singular value decomposition.",
+   "topics": [
+    {
+     "id": "s2-t1",
+     "title": "Vector space, subspaces"
+    },
+    {
+     "id": "s2-t2",
+     "title": "linear dependence and independence of vectors"
+    },
+    {
+     "id": "s2-t3",
+     "title": "matrices"
+    },
+    {
+     "id": "s2-t4",
+     "title": "projection matrix, orthogonal matrix, idempotent matrix, partition matrix and their properties"
+    },
+    {
+     "id": "s2-t5",
+     "title": "quadratic forms"
+    },
+    {
+     "id": "s2-t6",
+     "title": "systems of linear equations and solutions"
+    },
+    {
+     "id": "s2-t7",
+     "title": "Gaussian elimination"
+    },
+    {
+     "id": "s2-t8",
+     "title": "eigenvalues and eigenvectors"
+    },
+    {
+     "id": "s2-t9",
+     "title": "determinant, rank, nullity"
+    },
+    {
+     "id": "s2-t10",
+     "title": "projections"
+    },
+    {
+     "id": "s2-t11",
+     "title": "LU decomposition"
+    },
+    {
+     "id": "s2-t12",
+     "title": "singular value decomposition"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Calculus and Optimization",
+   "officialText": "Functions of a single variable, limit, continuity and differentiability, Taylor series, maxima and minima, optimization involving a single variable.",
+   "topics": [
+    {
+     "id": "s3-t1",
+     "title": "Functions of a single variable"
+    },
+    {
+     "id": "s3-t2",
+     "title": "limit, continuity and differentiability"
+    },
+    {
+     "id": "s3-t3",
+     "title": "Taylor series"
+    },
+    {
+     "id": "s3-t4",
+     "title": "maxima and minima"
+    },
+    {
+     "id": "s3-t5",
+     "title": "optimization involving a single variable"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Programming, Data Structures and Algorithms",
+   "officialText": "Programming in Python, basic data structures: stacks, queues, linked lists, trees, hash tables; Search algorithms: linear search and binary search, basic sorting algorithms: selection sort, bubble sort and insertion sort; divide and conquer: mergesort, quicksort; introduction to graph theory; basic graph algorithms: traversals and shortest path.",
+   "topics": [
+    {
+     "id": "s4-t1",
+     "title": "Programming in Python",
+     "lessons": [
+      "python-variables-types",
+      "python-decisions",
+      "python-loops",
+      "python-functions",
+      "python-lists-strings"
+     ],
+     "exercises": [
+      "py-sum-evens"
+     ]
+    },
+    {
+     "id": "s4-t2",
+     "title": "basic data structures: stacks, queues, linked lists, trees, hash tables",
+     "exercises": [
+      "js-balanced-brackets"
+     ]
+    },
+    {
+     "id": "s4-t3",
+     "title": "linear search and binary search",
+     "lessons": [
+      "dsa-binary-search"
+     ],
+     "exercises": [
+      "js-binary-search"
+     ]
+    },
+    {
+     "id": "s4-t4",
+     "title": "basic sorting algorithms: selection sort, bubble sort and insertion sort"
+    },
+    {
+     "id": "s4-t5",
+     "title": "divide and conquer: mergesort, quicksort"
+    },
+    {
+     "id": "s4-t6",
+     "title": "introduction to graph theory"
+    },
+    {
+     "id": "s4-t7",
+     "title": "basic graph algorithms: traversals and shortest path"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Database Management and Warehousing",
+   "officialText": "ER-model, relational model: relational algebra, tuple calculus, SQL, integrity constraints, normal form, file organization, indexing, data types, data transformation such as normalization, discretization, sampling, compression; data warehouse modelling: schema for multidimensional data models, concept hierarchies, measures: categorization and computations.",
+   "topics": [
+    {
+     "id": "s5-t1",
+     "title": "ER-model"
+    },
+    {
+     "id": "s5-t2",
+     "title": "relational model: relational algebra, tuple calculus"
+    },
+    {
+     "id": "s5-t3",
+     "title": "SQL",
+     "lessons": [
+      "sql-tables-select",
+      "sql-where-order",
+      "sql-aggregates",
+      "sql-joins"
+     ],
+     "exercises": [
+      "sql-top-students"
+     ]
+    },
+    {
+     "id": "s5-t4",
+     "title": "integrity constraints, normal form"
+    },
+    {
+     "id": "s5-t5",
+     "title": "file organization, indexing"
+    },
+    {
+     "id": "s5-t6",
+     "title": "data types"
+    },
+    {
+     "id": "s5-t7",
+     "title": "data transformation such as normalization, discretization, sampling, compression"
+    },
+    {
+     "id": "s5-t8",
+     "title": "schema for multidimensional data models",
+     "group": "data warehouse modelling"
+    },
+    {
+     "id": "s5-t9",
+     "title": "concept hierarchies",
+     "group": "data warehouse modelling"
+    },
+    {
+     "id": "s5-t10",
+     "title": "measures: categorization and computations",
+     "group": "data warehouse modelling"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Machine Learning",
+   "officialText": "Supervised Learning: regression and classification problems, simple linear regression, multiple linear regression, ridge regression, logistic regression, k-nearest neighbour, naive Bayes classifier, linear discriminant analysis, support vector machine, decision trees, bias-variance trade-off, cross-validation methods such as leave-one-out (LOO) cross-validation, k-folds cross-validation, multi-layer perceptron, feed-forward neural network; Unsupervised Learning: clustering algorithms, k-means/k-medoid, hierarchical clustering, top-down, bottom-up: single-linkage, multiple-linkage, dimensionality reduction, principal component analysis.",
+   "topics": [
+    {
+     "id": "s6-t1",
+     "title": "regression and classification problems",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t2",
+     "title": "simple linear regression, multiple linear regression",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t3",
+     "title": "ridge regression",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t4",
+     "title": "logistic regression",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t5",
+     "title": "k-nearest neighbour",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t6",
+     "title": "naive Bayes classifier",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t7",
+     "title": "linear discriminant analysis",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t8",
+     "title": "support vector machine",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t9",
+     "title": "decision trees",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t10",
+     "title": "bias-variance trade-off",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t11",
+     "title": "cross-validation methods such as leave-one-out (LOO) cross-validation, k-folds cross-validation",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t12",
+     "title": "multi-layer perceptron, feed-forward neural network",
+     "group": "Supervised Learning"
+    },
+    {
+     "id": "s6-t13",
+     "title": "clustering algorithms",
+     "group": "Unsupervised Learning"
+    },
+    {
+     "id": "s6-t14",
+     "title": "k-means/k-medoid",
+     "group": "Unsupervised Learning"
+    },
+    {
+     "id": "s6-t15",
+     "title": "hierarchical clustering, top-down, bottom-up: single-linkage, multiple-linkage",
+     "group": "Unsupervised Learning"
+    },
+    {
+     "id": "s6-t16",
+     "title": "dimensionality reduction, principal component analysis",
+     "group": "Unsupervised Learning"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "AI",
+   "officialText": "Search: informed, uninformed, adversarial; logic, propositional, predicate; reasoning under uncertainty topics — conditional independence representation, exact inference through variable elimination, and approximate inference through sampling.",
+   "topics": [
+    {
+     "id": "s7-t1",
+     "title": "Search: informed, uninformed, adversarial"
+    },
+    {
+     "id": "s7-t2",
+     "title": "logic, propositional, predicate"
+    },
+    {
+     "id": "s7-t3",
+     "title": "conditional independence representation",
+     "group": "reasoning under uncertainty"
+    },
+    {
+     "id": "s7-t4",
+     "title": "exact inference through variable elimination",
+     "group": "reasoning under uncertainty"
+    },
+    {
+     "id": "s7-t5",
+     "title": "approximate inference through sampling",
+     "group": "reasoning under uncertainty"
+    }
+   ]
+  }
+ ]
+}

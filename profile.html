@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Analytics 4 (GA4) with Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K6P94Q968B"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-K6P94Q968B', { send_page_view: false });
+  </script>
+  <meta name="description" content="Edit your PrepWise student profile: education, skills, interests, preferences and notifications.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Your profile — PrepWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="canonical" href="https://prepwises.online/profile">
+  <link rel="stylesheet" href="css/style.css?v=2.4">
+  <link rel="stylesheet" href="css/consent.css?v=2.5">
+  <link rel="stylesheet" href="css/site-theme.css?v=1.1">
+  <link rel="stylesheet" href="css/account.css?v=1.4">
+</head>
+<body class="pw-site pw-account" data-account-page="profile">
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="logo-icon">P</span>
+        Prep<span class="logo-text-wise">Wise</span>
+      </a>
+      <div class="navbar-nav" id="navMenu">
+        <a href="companies.html">Companies</a>
+        <a href="quiz.html">Quizzes</a>
+        <a href="internships.html">Internships</a>
+        <a href="exams.html">GATE Prep</a>
+        <a href="code.html">Coding</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+  <main class="container acct-main" id="main">
+
+      <div class="acct-card acct-unavailable" data-when="unavailable" hidden>
+        <h2>Student accounts are coming soon</h2>
+        <p>Everything on PrepWise already works without an account: company guides, timed quizzes, internships and saving internships on this device.</p>
+        <div class="acct-actions"><a class="quiz-btn quiz-btn-primary" href="quiz.html">Practise a quiz</a><a class="quiz-btn quiz-btn-secondary" href="internships.html">Browse internships</a></div>
+      </div>
+    <div data-when="signed-out" hidden class="acct-card acct-narrow">
+      <h2>Sign in to edit your profile</h2>
+      <div class="acct-actions"><a class="quiz-btn quiz-btn-primary" href="account.html">Sign in or create an account</a></div>
+    </div>
+
+    <form id="profileForm" class="profile-form" data-when="signed-in" hidden novalidate>
+      <header class="dash-head">
+        <div><p class="dash-kicker"><a href="dashboard.html">← Dashboard</a></p><h1>Your profile</h1></div>
+      </header>
+      <p class="acct-lead">Everything is optional and you can change it any time. We use your year of study and graduation year, not your age.</p>
+
+      <fieldset class="acct-card">
+        <legend>About you</legend>
+        <div class="profile-photo">
+          <img id="avatarPreview" alt="" width="72" height="72" hidden>
+          <span class="profile-photo-empty" id="avatarEmpty" aria-hidden="true">🙂</span>
+          <label class="quiz-btn quiz-btn-secondary profile-file-btn">Upload photo<input type="file" id="avatarInput" accept="image/jpeg,image/png,image/webp" class="sr-only"></label>
+          <span class="acct-hint">JPG, PNG or WebP, up to 1 MB. Only you can see it.</span>
+        </div>
+        <label>Full name<input name="full_name" maxlength="120" autocomplete="name"></label>
+      </fieldset>
+
+      <fieldset class="acct-card">
+        <legend>Education</legend>
+        <label>College or university<input name="college" maxlength="160" autocomplete="organization"></label>
+        <div class="profile-row">
+          <label>Degree<input name="degree" maxlength="80" list="degreeOptions" placeholder="e.g. B.Tech"></label>
+          <label>Branch<input name="branch" maxlength="80" list="branchOptions" placeholder="e.g. Computer Science"></label>
+        </div>
+        <div class="profile-row">
+          <label>Current year<select name="academic_year"><option value="">Choose</option><option value="1">1st year</option><option value="2">2nd year</option><option value="3">3rd year</option><option value="4">4th year</option><option value="5">5th year</option><option value="6">6th year</option></select></label>
+          <label>Semester<select name="semester"><option value="">Choose</option><option value="1">Semester 1</option><option value="2">Semester 2</option><option value="3">Semester 3</option><option value="4">Semester 4</option><option value="5">Semester 5</option><option value="6">Semester 6</option><option value="7">Semester 7</option><option value="8">Semester 8</option><option value="9">Semester 9</option><option value="10">Semester 10</option><option value="11">Semester 11</option><option value="12">Semester 12</option></select></label>
+        </div>
+        <div class="profile-row">
+          <label>Graduation year<select name="graduation_year"><option value="">Choose</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option><option value="2027">2027</option><option value="2028">2028</option><option value="2029">2029</option><option value="2030">2030</option><option value="2031">2031</option><option value="2032">2032</option><option value="2033">2033</option></select></label>
+          <label>Graduation month<select name="graduation_month"><option value="">Choose</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="acct-card">
+        <legend>Location and work style</legend>
+        <label>Where you live<input name="location" maxlength="120" placeholder="City, state" autocomplete="address-level2"></label>
+        <label>Preferred work locations <span class="acct-hint">Separate with commas</span><input name="preferred_locations" maxlength="600" placeholder="Bangalore, Hyderabad, Remote"></label>
+        <div class="profile-checks" role="group" aria-label="Work mode">
+          <span class="profile-checks-label">Work mode</span>
+          <label><input type="checkbox" name="work_mode_preferences" value="remote"> Remote</label>
+          <label><input type="checkbox" name="work_mode_preferences" value="hybrid"> Hybrid</label>
+          <label><input type="checkbox" name="work_mode_preferences" value="onsite"> On-site</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="acct-card">
+        <legend>Skills and interests</legend>
+        <label>Technical skills <span class="acct-hint">Separate with commas</span><input name="technical_skills" maxlength="1500" placeholder="Python, SQL, React, DSA"></label>
+        <label>Soft skills<input name="soft_skills" maxlength="800" placeholder="Communication, teamwork"></label>
+        <label>Interests<input name="interests" maxlength="800" placeholder="Machine learning, product design"></label>
+        <label>Career domains<input name="career_domains" maxlength="800" list="domainOptions" placeholder="Software engineering, Data science"></label>
+      </fieldset>
+
+      <fieldset class="acct-card">
+        <legend>Goals</legend>
+        <label>Target companies<input name="target_companies" maxlength="1500" placeholder="TCS, Infosys, Google"></label>
+        <label>Preferred roles<input name="preferred_roles" maxlength="800" placeholder="Software engineer intern, Data analyst"></label>
+      </fieldset>
+
+      <fieldset class="acct-card">
+        <legend>Internship preferences</legend>
+        <div class="profile-row">
+          <label>Minimum monthly stipend (₹)<input name="min_monthly_stipend" type="number" min="0" max="1000000" step="500" inputmode="numeric"></label>
+          <label>Longest duration (months)<input name="max_duration_months" type="number" min="1" max="24" inputmode="numeric"></label>
+        </div>
+        <div class="profile-row">
+          <label>Available from<input name="available_from" type="month" min="2024-01" max="2035-12"></label>
+          <label class="profile-inline-check"><input type="checkbox" name="paid_only"> Paid internships only</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="acct-card">
+        <legend>Resume</legend>
+        <p class="acct-hint">PDF up to 5 MB. Stored privately: only you can open it.</p>
+        <div class="profile-resume">
+          <label class="quiz-btn quiz-btn-secondary profile-file-btn">Upload resume<input type="file" id="resumeInput" accept="application/pdf" class="sr-only"></label>
+          <a id="resumeLink" class="acct-link" href="#" hidden target="_blank" rel="noopener">View current resume</a>
+        </div>
+      </fieldset>
+
+      <fieldset class="acct-card" id="notifications">
+        <legend>Notifications</legend>
+        <p class="acct-hint">You choose what you hear about. Nothing is sent yet; these settings take effect when alerts launch.</p>
+        <div class="profile-checks" role="group" aria-label="Channels">
+          <span class="profile-checks-label">Channels</span>
+          <label><input type="checkbox" name="in_app_enabled"> In PrepWise</label>
+          <label><input type="checkbox" name="email_enabled"> Email</label>
+          <label><input type="checkbox" name="push_enabled" disabled> Browser notifications <span class="acct-hint">(coming later; we will ask first)</span></label>
+        </div>
+        <div class="profile-checks" role="group" aria-label="Topics">
+          <span class="profile-checks-label">Topics</span>
+          <label><input type="checkbox" name="cat_new_matches"> New internships that match my profile</label>
+          <label><input type="checkbox" name="cat_followed_companies"> Openings from companies I follow</label>
+          <label><input type="checkbox" name="cat_deadline_reminders"> Deadline reminders for saved internships</label>
+          <label><input type="checkbox" name="cat_saved_updates"> Changes to saved internships</label>
+          <label><input type="checkbox" name="cat_hiring_bulletins"> Important hiring bulletins</label>
+        </div>
+        <label>How often<select name="frequency"><option value="instant">As it happens</option><option value="daily">Daily summary</option><option value="weekly">Weekly summary</option></select></label>
+      </fieldset>
+
+      <fieldset class="acct-card">
+        <legend>Privacy</legend>
+        <label class="profile-inline-check"><input type="checkbox" name="record_activity"> Keep a history of internships I view and apply links I open</label>
+        <p class="acct-hint">Quiz results and saved internships are always kept, because you asked for them. Admins cannot see your profile.</p>
+        <button type="button" class="acct-danger" id="deleteDataBtn">Delete all my PrepWise data</button>
+      </fieldset>
+
+      <div class="profile-savebar">
+        <p class="acct-status" id="accountStatus" role="status" aria-live="polite"></p>
+        <button type="submit" class="quiz-btn quiz-btn-primary">Save profile</button>
+      </div>
+
+      <datalist id="degreeOptions"><option value="B.Tech"><option value="B.E."><option value="B.Sc"><option value="BCA"><option value="B.Com"><option value="BBA"><option value="M.Tech"><option value="M.E."><option value="M.Sc"><option value="MCA"><option value="MBA"><option value="Diploma"></datalist>
+      <datalist id="branchOptions"><option value="Computer Science"><option value="Information Technology"><option value="Electronics and Communication"><option value="Electrical and Electronics"><option value="Mechanical"><option value="Civil"><option value="Chemical"><option value="AI and Data Science"><option value="Biotechnology"></datalist>
+      <datalist id="domainOptions"><option value="Software engineering"><option value="Data science"><option value="Cloud and DevOps"><option value="Cybersecurity"><option value="Product management"><option value="Core engineering"><option value="Finance"><option value="Marketing"><option value="Consulting"></datalist>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 PrepWise. Independent educational placement platform.</span>
+        <span>
+          <a href="privacy.html">Privacy</a> ·
+          <a href="terms.html">Terms</a> ·
+          <button type="button" class="open-consent-preferences" id="openConsentPreferences" style="background:none; border:none; color:inherit; padding:0; font:inherit; cursor:pointer;">Cookie Settings</button>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navMenu = document.getElementById('navMenu');
+    if (mobileMenuBtn && navMenu) {
+      mobileMenuBtn.addEventListener('click', () => navMenu.classList.toggle('open'));
+    }
+  </script>
+  <script src="js/public-config.js?v=2.4"></script>
+  <script src="js/consent.js?v=2.5"></script>
+  <script src="js/analytics.js?v=2.5"></script>
+  <script src="js/student.js?v=1.0"></script>
+  <script src="js/account-pages.js?v=1.3"></script>
+</body>
+</html>

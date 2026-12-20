@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Analytics 4 (GA4) with Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K6P94Q968B"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-K6P94Q968B', { send_page_view: false });
+  </script>
+  <meta name="description" content="Practice aptitude and technical MCQs with detailed step-by-step solutions. Company-specific interview preparation.">
+  <title>Practice Quiz — PrepWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="canonical" href="https://prepwises.online/quiz">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Practice Quiz — PrepWise">
+  <meta property="og:description" content="Practice aptitude and technical MCQs with detailed step-by-step solutions. Company-specific interview preparation.">
+  <meta property="og:url" content="https://prepwises.online/quiz">
+  <link rel="stylesheet" href="css/style.css?v=3.1">
+  <link rel="stylesheet" href="css/consent.css?v=2.5">
+  <link rel="stylesheet" href="css/site-theme.css?v=1.1">
+</head>
+<body class="pw-site pw-quiz">
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" role="navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="logo-icon">P</span>
+        Prep<span class="logo-text-wise">Wise</span>
+      </a>
+      <div class="navbar-nav" id="navMenu">
+        <a href="companies.html">Companies</a>
+        <a href="quiz.html" class="active">Quizzes</a>
+        <a href="internships.html">Internships</a>
+        <a href="exams.html">GATE Prep</a>
+        <a href="code.html">Coding</a>
+        <a href="index.html#mncNewsSection">📰 MNC News</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="about.html">About</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- ========== CURATED MNC HIRING TICKER ========== -->
+  <div class="news-ticker-bar">
+    <div class="container" style="display:flex; align-items:center; gap:12px; width:100%; max-width:800px;">
+      <span class="ticker-label">CURATED HIRING BULLETINS</span>
+      <div class="ticker-content" id="newsTickerText">
+        Loading curated MNC campus bulletins...
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== BREADCRUMB ========== -->
+  <div class="container" style="max-width:800px;">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="separator">›</span>
+      <a href="index.html" id="breadcrumbCompany">Company</a>
+      <span class="separator">›</span>
+      <span id="breadcrumbCategory">Quiz</span>
+    </div>
+  </div>
+
+  <!-- ========== QUIZ CONTAINER ========== -->
+  <div class="quiz-container" id="quizContainer">
+    <div class="loading-spinner" id="quizLoading">
+      <div class="spinner"></div>
+      <p>Loading questions...</p>
+    </div>
+
+    <!-- Role & Salary Target Banner -->
+    <div class="quiz-role-target-banner" id="quizRoleBanner" style="display:none;">
+      <div>
+        <div style="font-size:0.75rem; text-transform:uppercase; color:#94a3b8; font-weight:700;">Role Preparation Track:</div>
+        <div class="role-title" id="quizRoleTitle">Software Development Engineer</div>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-size:0.7rem; color:#94a3b8;">Benchmark Salary</div>
+        <div class="target-salary" id="quizRoleSalary">$168,000 / yr</div>
+      </div>
+    </div>
+
+    <!-- Quiz Header -->
+    <div class="quiz-header" id="quizHeader" style="display:none;">
+      <div class="quiz-header-top">
+        <h1 class="quiz-title" id="quizTitle" style="margin:0; font-size:1.15rem; font-weight:700; line-height:1.3;">Company Quiz</h1>
+        <div style="display:flex; align-items:center; gap:6px;">
+          <span class="tag" id="quizLevelBadge" style="display:none;">Level</span>
+          <span class="quiz-category-badge" id="quizCategoryBadge">Category</span>
+        </div>
+      </div>
+
+      <!-- Quick Level Switcher Inside Quiz -->
+      <div class="level-selector-bar" style="margin: 8px 0 12px; font-size:0.75rem;">
+        <span style="font-weight:700; color:var(--color-text-muted);">Filter Level:</span>
+        <button class="level-pill active" data-quiz-level="">All</button>
+        <button class="level-pill" data-quiz-level="Beginner">🌱 Beginner</button>
+        <button class="level-pill" data-quiz-level="Intermediate">⚡ Intermediate</button>
+        <button class="level-pill" data-quiz-level="Advanced">⚔️ Advanced</button>
+        <button class="level-pill pill-legend" data-quiz-level="Legend">👑 Legend</button>
+      </div>
+
+      <div class="quiz-progress">
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill" style="width:0%"></div>
+        </div>
+        <div class="progress-text">
+          <span id="progressText">Question 1 of 50</span>
+          <span id="scoreText">Score: 0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Question Card -->
+    <div id="questionArea" style="display:none;">
+      <!-- Populated by quiz.js -->
+    </div>
+
+    <div class="ad-slot ad-slot-inline" id="ad-quiz-between-questions" data-ad-slot="quiz-between-questions" data-ad-trigger="between-questions" aria-label="Advertisement"></div>
+
+    <!-- Quiz Navigation -->
+    <div class="quiz-nav" id="quizNav" style="display:none;">
+      <button class="quiz-btn quiz-btn-secondary" id="prevBtn" disabled>
+        ← Previous
+      </button>
+      <button class="quiz-btn quiz-btn-secondary" id="skipBtn">
+        Skip →
+      </button>
+      <button class="quiz-btn quiz-btn-primary" id="nextBtn">
+        Next →
+      </button>
+    </div>
+
+    <!-- Quiz Results -->
+    <div class="quiz-results" id="quizResults" style="display:none;">
+      <!-- Populated by quiz.js -->
+    </div>
+
+    <!-- Reserved for a future responsive ad integration. Kept empty until enabled. -->
+    <div class="ad-slot ad-slot-banner" id="ad-quiz-results" data-ad-slot="quiz-results" data-ad-trigger="results-render" style="display:none;" aria-label="Advertisement"></div>
+    <div class="ad-slot ad-slot-inline" id="ad-quiz-before-results" data-ad-slot="quiz-before-results" data-ad-trigger="before-results" style="display:none;" aria-label="Advertisement"></div>
+  </div>
+
+  <div class="ad-slot ad-slot-sticky ad-slot-sticky-desktop" id="ad-sticky-bottom-desktop" data-ad-slot="sticky-bottom-desktop" data-ad-trigger="after-page-load" data-ad-dismissible="true" aria-label="Advertisement">
+    <button class="ad-slot-close" type="button" aria-label="Close advertisement" hidden>×</button>
+  </div>
+  <div class="ad-slot ad-slot-sticky ad-slot-sticky-mobile" id="ad-sticky-bottom-mobile" data-ad-slot="sticky-bottom-mobile" data-ad-trigger="after-page-load" data-ad-dismissible="true" aria-label="Advertisement">
+    <button class="ad-slot-close" type="button" aria-label="Close advertisement" hidden>×</button>
+  </div>
+
+  <div class="ad-slot ad-slot-overlay" id="ad-interstitial" data-ad-slot="interstitial" data-ad-trigger="future-page-transition" data-ad-dismissible="true" role="dialog" aria-modal="true" aria-label="Advertisement" hidden>
+    <button class="ad-slot-close" type="button" aria-label="Close advertisement" hidden>×</button>
+  </div>
+  <div class="ad-slot ad-slot-overlay" id="ad-exit-intent" data-ad-slot="exit-intent" data-ad-trigger="future-exit-intent" data-ad-dismissible="true" role="dialog" aria-modal="true" aria-label="Advertisement" hidden>
+    <button class="ad-slot-close" type="button" aria-label="Close advertisement" hidden>×</button>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:var(--space-sm); border:none; padding-top:0;">
+        <span>&copy; 2026 PrepWise. Independent educational placement platform.</span>
+        <div style="display:flex; gap:var(--space-md); flex-wrap:wrap;">
+          <a href="companies.html" style="color:var(--color-text-muted);">Companies</a>
+          <a href="about.html" style="color:var(--color-text-muted);">About</a>
+          <a href="contact.html" style="color:var(--color-text-muted);">Contact</a>
+          <a href="privacy.html" style="color:var(--color-text-muted);">Privacy</a>
+          <a href="terms.html" style="color:var(--color-text-muted);">Terms</a>
+          <a href="disclaimer.html" style="color:var(--color-text-muted);">Disclaimer</a>
+          <button type="button" class="open-consent-preferences" id="openConsentPreferences" style="background:none; border:none; color:var(--color-text-muted); padding:0; font:inherit; cursor:pointer;">Cookie Settings</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/public-config.js?v=2.4"></script>
+  <script src="js/consent.js?v=2.5"></script>
+  <script src="js/analytics.js?v=2.6"></script>
+  <script src="js/ad-registry.js?v=2.4"></script>
+  <script src="js/ad-loader.js?v=2.4"></script>
+  <script src="js/adsterra-config.js?v=2.4"></script>
+  <script src="js/adsterra-provider.js?v=2.4"></script>
+  <script src="js/services/contentSource.js?v=1.0"></script>
+  <script src="js/quiz.js?v=2.8"></script>
+  <script src="js/news.js?v=2.4"></script>
+  <script src="js/student.js?v=1.0"></script>
+</body>
+</html>

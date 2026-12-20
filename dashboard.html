@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Analytics 4 (GA4) with Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K6P94Q968B"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-K6P94Q968B', { send_page_view: false });
+  </script>
+  <meta name="description" content="Your PrepWise dashboard: quiz history, saved internships, followed companies, saved searches and notifications.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>My PrepWise — PrepWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="canonical" href="https://prepwises.online/dashboard">
+  <link rel="stylesheet" href="css/style.css?v=2.4">
+  <link rel="stylesheet" href="css/consent.css?v=2.5">
+  <link rel="stylesheet" href="css/site-theme.css?v=1.1">
+  <link rel="stylesheet" href="css/account.css?v=1.6">
+</head>
+<body class="pw-site pw-account" data-account-page="dashboard">
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="logo-icon">P</span>
+        Prep<span class="logo-text-wise">Wise</span>
+      </a>
+      <div class="navbar-nav" id="navMenu">
+        <a href="companies.html">Companies</a>
+        <a href="quiz.html">Quizzes</a>
+        <a href="internships.html">Internships</a>
+        <a href="exams.html">GATE Prep</a>
+        <a href="code.html">Coding</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+  <main class="container acct-main" id="main">
+
+      <div class="acct-card acct-unavailable" data-when="unavailable" hidden>
+        <h2>Student accounts are coming soon</h2>
+        <p>Everything on PrepWise already works without an account: company guides, timed quizzes, internships and saving internships on this device.</p>
+        <div class="acct-actions"><a class="quiz-btn quiz-btn-primary" href="quiz.html">Practise a quiz</a><a class="quiz-btn quiz-btn-secondary" href="internships.html">Browse internships</a></div>
+      </div>
+    <div data-when="signed-out" hidden class="acct-card acct-narrow">
+      <h2>Sign in to see your dashboard</h2>
+      <p>Your dashboard keeps quiz results and saved internships across devices. It is optional.</p>
+      <div class="acct-actions"><a class="quiz-btn quiz-btn-primary" href="account.html">Sign in or create an account</a></div>
+    </div>
+
+    <div data-when="signed-in" hidden>
+      <header class="dash-head">
+        <div>
+          <p class="dash-kicker" id="dashEmail"></p>
+          <h1 id="dashGreeting">Your dashboard</h1>
+        </div>
+        <div class="dash-head-actions">
+          <a class="quiz-btn quiz-btn-secondary" href="profile.html">Edit profile</a>
+          <button type="button" class="quiz-btn quiz-btn-secondary" id="signOutBtn">Sign out</button>
+        </div>
+      </header>
+
+      <section class="acct-card dash-merge" id="mergePrompt" aria-labelledby="mergeTitle" hidden>
+        <h2 id="mergeTitle">Add this device's progress to your account?</h2>
+        <p id="mergeText"></p>
+        <div class="acct-actions">
+          <button type="button" class="quiz-btn quiz-btn-primary" id="mergeYes">Add to my account</button>
+          <button type="button" class="quiz-btn quiz-btn-secondary" id="mergeNo">Discard</button>
+        </div>
+        <p class="acct-fineprint">Not <strong id="mergeEmail"></strong>? <button type="button" class="acct-link" id="mergeSignOut">Sign out</button></p>
+      </section>
+
+      <section class="acct-card" id="coachCard" aria-labelledby="coachCardTitle" hidden>
+        <h2 id="coachCardTitle">AI Placement Coach</h2>
+        <p>Ask about a topic, some code, a study plan or an interview question.</p>
+        <div class="acct-actions"><a class="quiz-btn quiz-btn-primary" href="coach.html">Ask the coach</a></div>
+      </section>
+
+      <section class="acct-card" id="learningProgress" aria-labelledby="lpTitle" hidden>
+        <h2 id="lpTitle">Your learning progress</h2>
+        <div data-lp></div>
+      </section>
+
+      <section class="acct-card" id="studyNext" aria-labelledby="snTitle" hidden>
+        <h2 id="snTitle">What to study next</h2>
+        <ol class="sn-list"></ol>
+      </section>
+
+      <section class="gp" id="progressArea" aria-labelledby="gpTitle" hidden>
+        <div class="gp-hero">
+          <div class="gp-level" id="gpLevel" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="64" height="64"><circle class="gp-ring-bg" cx="32" cy="32" r="28"/><circle class="gp-ring" id="gpRing" cx="32" cy="32" r="28"/></svg>
+            <span id="gpLevelNum">1</span>
+          </div>
+          <div class="gp-hero-main">
+            <h2 id="gpTitle">Your preparation</h2>
+            <p class="gp-level-name" id="gpLevelName">Level 1</p>
+            <div class="gp-bar" id="gpXpBar" role="progressbar" aria-label="XP towards the next level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="gpXpFill"></span></div>
+            <p class="gp-xp" id="gpXpText"></p>
+          </div>
+        </div>
+        <ul class="gp-chips" id="gpChips" aria-label="Your gems, league and streak protectors"></ul>
+        <p class="gp-store-link"><a href="journey.html#jrStore">Open the Prep Gems store</a></p>
+        <p class="gp-store-link"><a href="academy.html?view=mistakes">My Mistakes: revise what you got wrong</a></p>
+        <div class="gp-next" id="gpNext">
+          <div class="gp-next-text" id="gpNextText"></div>
+          <a class="quiz-btn quiz-btn-primary gp-next-cta" href="journey.html">Open your Placement Journey</a>
+        </div>
+        <p class="gp-booster" id="gpBooster" hidden></p>
+        <div class="gp-stats">
+          <div class="gp-stat" id="gpStreak"></div>
+          <div class="gp-stat" id="gpToday"></div>
+        </div>
+        <div class="gp-cal-wrap">
+          <ol class="gp-cal" id="gpCalendar" aria-label="Practice days in the last 14 days"></ol>
+          <p class="gp-rule" id="gpRule"></p>
+        </div>
+        <div class="gp-grid">
+          <section class="gp-block" aria-labelledby="gpChallengesTitle">
+            <h3 id="gpChallengesTitle">This week</h3>
+            <ul class="gp-list" id="gpChallenges"></ul>
+          </section>
+          <section class="gp-block" aria-labelledby="gpBadgesTitle">
+            <h3 id="gpBadgesTitle">Achievements <span class="gp-muted" id="gpBadgeCount"></span></h3>
+            <ul class="gp-badges" id="gpBadges"></ul>
+          </section>
+          <section class="gp-block" aria-labelledby="gpRecentTitle">
+            <h3 id="gpRecentTitle">Recent XP</h3>
+            <ul class="gp-list" id="gpRecent"></ul>
+          </section>
+          <section class="gp-block" aria-labelledby="gpBoardTitle">
+            <div class="gp-board-head">
+              <h3 id="gpBoardTitle">Leaderboard</h3>
+              <div class="gp-seg" role="group" aria-label="Leaderboard period">
+                <button type="button" data-period="week" aria-pressed="true">Week</button>
+                <button type="button" data-period="month" aria-pressed="false">Month</button>
+              </div>
+            </div>
+            <div id="gpBoardList"></div>
+          </section>
+        </div>
+        <details class="gp-settings" id="gpSettings">
+          <summary>Daily goal and leaderboard</summary>
+          <form id="gpSettingsForm" novalidate>
+            <label>Daily goal
+              <select name="daily_goal">
+                <option value="1">1 quiz a day</option><option value="2">2 quizzes a day</option><option value="3">3 quizzes a day</option><option value="4">4 quizzes a day</option><option value="5">5 quizzes a day</option>
+              </select>
+            </label>
+            <label>Display name on the leaderboard
+              <input name="display_name" maxlength="24" autocomplete="nickname" placeholder="e.g. Asha K">
+            </label>
+            <label class="gp-check"><input type="checkbox" name="leaderboard_opt_in"> Show me on the leaderboard</label>
+            <p class="gp-fine">Only your display name and XP are shown, never your email or profile. You can leave at any time.</p>
+            <button type="submit" class="quiz-btn quiz-btn-primary">Save</button>
+            <p class="gp-form-status" id="gpSettingsStatus" role="status"></p>
+          </form>
+        </details>
+        <details class="gp-how">
+          <summary>How XP, gems and streaks work</summary>
+          <ul>
+            <li>A quiz with at least 5 questions answered earns 20 XP; 100% on a quiz of 10 or more questions adds 15. The first 8 quizzes each day (India time) earn XP.</li>
+            <li>Journey lessons earn 10 XP; checkpoints earn 100 XP and 25 Prep Gems. Reaching your daily goal earns 30 XP. Weekly challenges, streak milestones and some achievements add XP and gems once.</li>
+            <li>Gems are earned only by learning and spent only in the PrepWise store on boosters, streak protectors and cosmetics. There is no way to buy gems, and nothing is random.</li>
+            <li>Your streak counts days you finish a quiz while signed in. Miss one day and practise the next, and it continues (once every 7 days). A streak protector covers one more missed day.</li>
+            <li>Weekend quizzes earn 25% more XP. A booster doubles quiz XP for 15 minutes. They never stack: the higher one applies.</li>
+            <li>Everything is calculated by PrepWise from your activity, never by your browser. Every feature stays free.</li>
+          </ul>
+        </details>
+        <div class="gp-toast" id="gpToast" role="status" aria-live="polite" hidden></div>
+        <div class="gp-levelup" id="gpLevelUp" role="dialog" aria-modal="false" aria-labelledby="gpLevelUpTitle" hidden>
+          <div class="gp-levelup-card">
+            <span class="gp-levelup-num" id="gpLevelUpNum"></span>
+            <h2 id="gpLevelUpTitle">Level up</h2>
+            <p id="gpLevelUpText"></p>
+            <button type="button" class="quiz-btn quiz-btn-primary" id="gpLevelUpClose">Keep going</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="fy" id="forYou" aria-labelledby="fyTitle">
+        <div class="fy-head">
+          <div>
+            <h2 id="fyTitle">For you</h2>
+            <p class="fy-sub">Matched on what each listing states and your profile. Not a prediction of selection.</p>
+          </div>
+          <button type="button" class="fy-bell" id="notifBell" aria-controls="notifTitle" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3a1.5 1.5 0 0 0-3 0v1.16A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg>
+            <span class="fy-bell-count" id="notifCount" hidden>0</span>
+          </button>
+        </div>
+        <div class="fy-gap" id="fyGaps" hidden></div>
+        <div class="fy-tabs" role="tablist" aria-label="Opportunity lists" id="fyTabs"></div>
+        <div id="fyPanel" class="fy-panel" role="tabpanel" aria-live="polite"><p class="dash-empty">Finding opportunities for you…</p></div>
+        <div class="fy-row" id="fyCompaniesWrap" hidden>
+          <h3>Companies to prepare for</h3>
+          <ul class="fy-companies" id="fyCompanies"></ul>
+        </div>
+        <div class="fy-row" id="fyPlacementsWrap" hidden>
+          <h3>Placement drives for your batch</h3>
+          <ul class="dash-list" id="fyPlacements"></ul>
+        </div>
+      </section>
+
+      <section class="acct-card dash-complete" aria-labelledby="completeTitle">
+        <div class="dash-complete-top">
+          <h2 id="completeTitle">Profile <span id="completePercent">0</span>% complete</h2>
+          <a href="profile.html" class="acct-link">Complete profile</a>
+        </div>
+        <div class="dash-meter" role="progressbar" aria-labelledby="completeTitle" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="completeBar"></span></div>
+        <ul class="dash-checklist" id="completeChecklist"></ul>
+        <p class="acct-fineprint">The more of your profile you fill in, the more listings PrepWise can check for you.</p>
+      </section>
+
+      <div class="dash-grid">
+        <section class="acct-card" aria-labelledby="quizTitle">
+          <div class="dash-section-head"><h2 id="quizTitle">Quiz history</h2><a class="acct-link" href="quiz.html">Take a quiz</a></div>
+          <div id="progressList" class="dash-progress"></div>
+          <ol id="attemptList" class="dash-list"><li class="dash-empty">Loading…</li></ol>
+        </section>
+
+        <section class="acct-card" aria-labelledby="savedTitle">
+          <div class="dash-section-head"><h2 id="savedTitle">Saved internships</h2><a class="acct-link" href="internships.html">Browse</a></div>
+          <ul id="savedList" class="dash-list"><li class="dash-empty">Loading…</li></ul>
+        </section>
+
+        <section class="acct-card" aria-labelledby="openedTitle">
+          <div class="dash-section-head"><h2 id="openedTitle">Your applications</h2></div>
+          <p class="acct-hint">PrepWise sees when you press Apply, not whether you submit. <span id="openedHow" hidden>Tell us below to keep track.</span></p>
+          <ul id="openedList" class="dash-list"><li class="dash-empty">Loading…</li></ul>
+          <details id="viewedBox" class="dash-viewed" hidden><summary>Viewed, Apply not pressed (<span id="viewedCount">0</span>)</summary><ul id="viewedList" class="dash-list"></ul></details>
+        </section>
+
+        <section class="acct-card" aria-labelledby="followTitle">
+          <div class="dash-section-head"><h2 id="followTitle">Followed companies</h2></div>
+          <form id="followForm" class="dash-inline-form">
+            <label class="sr-only" for="followSelect">Company to follow</label>
+            <select id="followSelect"><option value="">Choose a company…</option></select>
+            <button type="submit" class="quiz-btn quiz-btn-secondary">Follow</button>
+          </form>
+          <ul id="followList" class="dash-chips"></ul>
+        </section>
+
+        <section class="acct-card" aria-labelledby="searchTitle">
+          <div class="dash-section-head"><h2 id="searchTitle">Saved searches</h2></div>
+          <form id="searchForm" class="dash-search-form">
+            <label>Name<input name="name" maxlength="80" required placeholder="e.g. Remote web internships"></label>
+            <label>Keywords<input name="q" maxlength="80" placeholder="Role, company or skill"></label>
+            <label>Location<input name="location" maxlength="80" placeholder="e.g. Bangalore"></label>
+            <label>Work mode<select name="work_mode"><option value="">Any</option><option value="remote">Remote</option><option value="hybrid">Hybrid</option><option value="onsite">On-site</option></select></label>
+            <button type="submit" class="quiz-btn quiz-btn-secondary">Save search</button>
+          </form>
+          <ul id="searchList" class="dash-list"></ul>
+          <p class="acct-fineprint">Each search shows how many open listings match right now. Email alerts are not sent.</p>
+        </section>
+
+        <section class="acct-card dash-wide" aria-labelledby="notifTitle">
+          <div class="dash-section-head"><h2 id="notifTitle">Notifications</h2><button type="button" class="acct-link" id="markAllRead" hidden>Mark all as read</button></div>
+          <ul id="notifList" class="dash-list"><li class="dash-empty">Loading…</li></ul>
+          <a class="acct-link" href="profile.html#notifications">Notification settings</a>
+        </section>
+      </div>
+      <p class="acct-status" id="accountStatus" role="status" aria-live="polite"></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 PrepWise. Independent educational placement platform.</span>
+        <span>
+          <a href="privacy.html">Privacy</a> ·
+          <a href="terms.html">Terms</a> ·
+          <button type="button" class="open-consent-preferences" id="openConsentPreferences" style="background:none; border:none; color:inherit; padding:0; font:inherit; cursor:pointer;">Cookie Settings</button>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navMenu = document.getElementById('navMenu');
+    if (mobileMenuBtn && navMenu) {
+      mobileMenuBtn.addEventListener('click', () => navMenu.classList.toggle('open'));
+    }
+  </script>
+  <script src="js/public-config.js?v=2.4"></script>
+  <script src="js/consent.js?v=2.5"></script>
+  <script src="js/analytics.js?v=2.5"></script>
+  <script src="js/student.js?v=1.2"></script>
+  <script src="js/services/eligibility.js?v=2.0"></script>
+  <script src="js/services/opportunities.js?v=1.0"></script>
+  <script src="js/progress.js?v=2.2"></script>
+  <script src="js/recommend.js?v=1.1"></script>
+  <script src="js/learning.js?v=1.0"></script>
+  <script src="js/account-pages.js?v=1.3"></script>
+  <script src="js/coach.js?v=2.0"></script>
+</body>
+</html>

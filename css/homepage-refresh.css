@@ -1,0 +1,412 @@
+/* ============================================================
+   PrepWise Homepage Refresh (v1)
+   Every rule is scoped to .pw-home (homepage <body> only).
+   Ad containers (.ad-slot and descendants) are intentionally
+   never targeted by this file.
+   Depends on: css/design-tokens.css
+   ============================================================ */
+
+/* ---------- Base ---------- */
+.pw-home {
+  background: var(--pw-color-bg);
+  color: var(--pw-color-text);
+  font-family: var(--pw-font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Skip link ---------- */
+.pw-home .pw-skip-link {
+  position: absolute;
+  left: var(--pw-space-4);
+  top: -100px;
+  z-index: 1000;
+  padding: var(--pw-space-2) var(--pw-space-4);
+  background: var(--pw-black);
+  color: var(--pw-yellow-500);
+  font-weight: 800;
+  border-radius: var(--pw-radius-sm);
+  text-decoration: none;
+}
+.pw-home .pw-skip-link:focus {
+  top: var(--pw-space-2);
+  outline: 3px solid var(--pw-yellow-500);
+  outline-offset: 2px;
+}
+
+/* ---------- Visible keyboard focus (page regions only, not ads) ---------- */
+.pw-home :is(.navbar, .hero, .filter-section, .companies-section, .mnc-news-section, .how-it-works, .footer) :is(a, button, input, select, [tabindex]):focus-visible {
+  outline: 3px solid var(--pw-black);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--pw-yellow-500);
+  border-radius: var(--pw-radius-sm);
+}
+.pw-home .footer :is(a, button):focus-visible {
+  outline-color: var(--pw-yellow-500);
+  box-shadow: none;
+}
+
+/* ---------- Navbar ---------- */
+.pw-home .navbar {
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid var(--pw-color-border);
+}
+.pw-home .navbar-nav a {
+  color: var(--pw-color-text-2);
+  font-weight: 600;
+  border-radius: var(--pw-radius-sm);
+  transition: color var(--pw-dur-fast) var(--pw-ease-out), background-color var(--pw-dur-fast) var(--pw-ease-out);
+}
+.pw-home .navbar-nav a:hover {
+  color: var(--pw-color-text);
+  background: var(--pw-yellow-100);
+}
+.pw-home .navbar-nav a.active {
+  color: var(--pw-color-text);
+  background: var(--pw-yellow-500);
+}
+
+/* ---------- Hero ---------- */
+.pw-home .hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: var(--pw-section-y) 0 calc(var(--pw-section-y) * 0.85);
+  background:
+    radial-gradient(60% 55% at 50% 0%, rgba(250, 204, 21, 0.22) 0%, rgba(250, 204, 21, 0) 70%),
+    linear-gradient(180deg, var(--pw-white) 0%, var(--pw-color-bg) 100%);
+  border-bottom: 1px solid var(--pw-color-border);
+}
+/* Subtle dotted grid texture, pure CSS (no images) */
+.pw-home .hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: radial-gradient(rgba(9, 9, 11, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 75%);
+  mask-image: linear-gradient(180deg, #000 0%, transparent 75%);
+  pointer-events: none;
+}
+
+.pw-home .hero-badge {
+  font-size: var(--pw-text-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: var(--pw-space-2) var(--pw-space-4);
+  border-radius: var(--pw-radius-pill);
+  box-shadow: var(--pw-shadow-1);
+  max-width: 100%;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.pw-home .hero h1 {
+  font-size: var(--pw-text-display);
+  font-weight: 800;
+  line-height: var(--pw-leading-tight);
+  letter-spacing: var(--pw-tracking-tight);
+  color: var(--pw-color-text);
+  max-width: 860px;
+  text-wrap: balance;
+}
+
+/* Yellow "marker" highlight replaces the legacy blue/purple gradient text */
+.pw-home .hero h1 .highlight {
+  background: linear-gradient(180deg, transparent 58%, var(--pw-yellow-500) 58%, var(--pw-yellow-500) 92%, transparent 92%);
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  -webkit-text-fill-color: currentColor;
+  color: var(--pw-color-text);
+  padding: 0 0.12em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.pw-home .hero > .container > p {
+  font-size: var(--pw-text-lg);
+  line-height: var(--pw-leading-body);
+  color: var(--pw-color-text-2);
+  max-width: 640px;
+}
+
+/* Stats: existing figures only, restyled */
+.pw-home .hero-stats {
+  gap: var(--pw-space-3);
+  max-width: 920px;
+}
+.pw-home .hero-stat {
+  position: relative;
+  background: var(--pw-color-surface);
+  border: 1px solid var(--pw-color-border);
+  border-radius: var(--pw-radius-md);
+  padding: var(--pw-space-4) var(--pw-space-4) var(--pw-space-4);
+  box-shadow: var(--pw-shadow-1);
+  overflow: hidden;
+  transition: transform var(--pw-dur-base) var(--pw-ease-out), box-shadow var(--pw-dur-base) var(--pw-ease-out), border-color var(--pw-dur-base) var(--pw-ease-out);
+}
+.pw-home .hero-stat::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--pw-yellow-500);
+}
+.pw-home .hero-stat:hover {
+  transform: translateY(-2px);
+  border-color: var(--pw-color-border-strong);
+  box-shadow: var(--pw-shadow-2);
+}
+.pw-home .hero-stat .stat-number {
+  font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--pw-color-text);
+}
+.pw-home .hero-stat .stat-label {
+  font-size: var(--pw-text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--pw-tracking-label);
+  color: var(--pw-color-text-muted);
+  margin-top: var(--pw-space-1);
+}
+
+/* Platform pillars */
+.pw-home .portal-pillars-grid {
+  gap: var(--pw-space-4);
+  margin-top: var(--pw-space-8);
+}
+.pw-home .portal-pillar-card {
+  min-height: 84px;
+  padding: var(--pw-space-4);
+  border: 1.5px solid var(--pw-color-border);
+  border-radius: var(--pw-radius-lg);
+  background: var(--pw-color-surface);
+  box-shadow: var(--pw-shadow-1);
+  transition: transform var(--pw-dur-base) var(--pw-ease-out), box-shadow var(--pw-dur-base) var(--pw-ease-out), border-color var(--pw-dur-base) var(--pw-ease-out);
+}
+.pw-home .portal-pillar-card:hover {
+  transform: translate(-2px, -2px);
+  border-color: var(--pw-black);
+  box-shadow: var(--pw-shadow-brand);
+}
+.pw-home .portal-pillar-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--pw-radius-md);
+  background: var(--pw-yellow-100);
+  border: 1px solid var(--pw-yellow-300);
+}
+.pw-home .portal-pillar-body strong {
+  font-size: 0.95rem;
+  color: var(--pw-color-text);
+}
+.pw-home .portal-pillar-body span {
+  font-size: 0.8rem;
+  color: var(--pw-color-text-muted);
+}
+.pw-home .portal-pillar-cta {
+  color: var(--pw-color-text);
+  font-weight: 800;
+  white-space: nowrap;
+  transition: transform var(--pw-dur-base) var(--pw-ease-out);
+}
+.pw-home .portal-pillar-card:hover .portal-pillar-cta {
+  transform: translateX(3px);
+}
+/* Featured pillar: inverted black/yellow */
+.pw-home .portal-pillar-featured {
+  background: var(--pw-black);
+  border-color: var(--pw-black);
+}
+.pw-home .portal-pillar-featured .portal-pillar-icon {
+  background: var(--pw-yellow-500);
+  border-color: var(--pw-yellow-500);
+}
+.pw-home .portal-pillar-featured .portal-pillar-body strong {
+  color: var(--pw-white);
+}
+.pw-home .portal-pillar-featured .portal-pillar-body span {
+  color: #d4d4d8; /* 12:1 on black */
+}
+.pw-home .portal-pillar-featured .portal-pillar-cta {
+  color: var(--pw-yellow-500);
+}
+.pw-home .portal-pillar-featured:hover {
+  border-color: var(--pw-black);
+  box-shadow: 4px 4px 0 var(--pw-yellow-500);
+}
+
+/* ---------- Filter bar ---------- */
+.pw-home .filter-section {
+  background: rgba(250, 250, 249, 0.94);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.pw-home .filter-search input,
+.pw-home .filter-select {
+  border-radius: var(--pw-radius-md);
+  border-color: var(--pw-color-border);
+  transition: border-color var(--pw-dur-fast) var(--pw-ease-out), box-shadow var(--pw-dur-fast) var(--pw-ease-out);
+}
+.pw-home .filter-search input:hover,
+.pw-home .filter-select:hover {
+  border-color: var(--pw-color-border-strong);
+}
+.pw-home .level-pill {
+  min-height: 36px;
+  transition: background-color var(--pw-dur-fast) var(--pw-ease-out), border-color var(--pw-dur-fast) var(--pw-ease-out), color var(--pw-dur-fast) var(--pw-ease-out);
+}
+
+/* ---------- Sections rhythm ---------- */
+.pw-home .companies-section {
+  padding-top: var(--pw-space-8);
+  padding-bottom: var(--pw-space-12);
+}
+.pw-home .mnc-news-section {
+  padding-top: var(--pw-section-y);
+  padding-bottom: var(--pw-section-y);
+  border-top: 1px solid var(--pw-color-border);
+}
+
+/* ---------- How it works ---------- */
+.pw-home .how-it-works {
+  padding: var(--pw-section-y) 0;
+  background: var(--pw-color-surface);
+  border-top: 1px solid var(--pw-color-border);
+}
+.pw-home .how-it-works h2 {
+  font-size: var(--pw-text-xl);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin-bottom: var(--pw-space-8);
+}
+.pw-home .how-it-works h2::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin: var(--pw-space-3) auto 0;
+  border-radius: var(--pw-radius-pill);
+  background: var(--pw-yellow-500);
+}
+.pw-home .steps-grid {
+  gap: var(--pw-space-4);
+}
+.pw-home .step-card {
+  background: var(--pw-color-bg);
+  border: 1px solid var(--pw-color-border);
+  border-radius: var(--pw-radius-lg);
+  padding: var(--pw-space-6);
+  text-align: left;
+  transition: transform var(--pw-dur-base) var(--pw-ease-out), border-color var(--pw-dur-base) var(--pw-ease-out), box-shadow var(--pw-dur-base) var(--pw-ease-out);
+}
+.pw-home .step-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--pw-color-border-strong);
+  box-shadow: var(--pw-shadow-2);
+}
+.pw-home .step-number {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--pw-radius-md);
+  background: var(--pw-black);
+  color: var(--pw-yellow-500);
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 var(--pw-space-4);
+}
+.pw-home .step-card h3 {
+  font-size: var(--pw-text-md);
+  font-weight: 800;
+  color: var(--pw-color-text);
+  margin-bottom: var(--pw-space-2);
+}
+.pw-home .step-card p {
+  font-size: var(--pw-text-sm);
+  line-height: var(--pw-leading-body);
+  color: var(--pw-color-text-2);
+}
+
+/* ---------- Footer ---------- */
+.pw-home .footer {
+  border-top: 3px solid var(--pw-yellow-500);
+}
+
+/* ---------- Motion: staggered hero entrance ---------- */
+@keyframes pw-fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pw-home .hero-badge,
+  .pw-home .hero h1,
+  .pw-home .hero > .container > p,
+  .pw-home .hero-stats,
+  .pw-home .portal-pillars-grid {
+    animation: pw-fade-up var(--pw-dur-enter) var(--pw-ease-out) both;
+  }
+  .pw-home .hero h1                 { animation-delay: 60ms; }
+  .pw-home .hero > .container > p   { animation-delay: 120ms; }
+  .pw-home .hero-stats              { animation-delay: 180ms; }
+  .pw-home .portal-pillars-grid     { animation-delay: 240ms; }
+}
+@media (prefers-reduced-motion: reduce) {
+  /* Scoped to the specific homepage elements this stylesheet animates;
+     never matches ad containers or their descendants. */
+  .pw-home .navbar-nav a,
+  .pw-home .hero-badge,
+  .pw-home .hero h1,
+  .pw-home .hero > .container > p,
+  .pw-home .hero-stats,
+  .pw-home .hero-stat,
+  .pw-home .portal-pillars-grid,
+  .pw-home .portal-pillar-card,
+  .pw-home .portal-pillar-cta,
+  .pw-home .filter-select,
+  .pw-home .level-pill,
+  .pw-home .step-card {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+  .pw-home .hero-stat:hover,
+  .pw-home .portal-pillar-card:hover,
+  .pw-home .step-card:hover,
+  .pw-home .portal-pillar-card:hover .portal-pillar-cta {
+    transform: none;
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .pw-home .portal-pillars-grid {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+  }
+}
+@media (max-width: 600px) {
+  .pw-home .hero {
+    padding-top: var(--pw-space-8);
+    padding-bottom: var(--pw-space-8);
+  }
+  .pw-home .hero h1 br {
+    display: none;
+  }
+  .pw-home .hero > .container > p {
+    font-size: var(--pw-text-md);
+  }
+  .pw-home .hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0;
+  }
+  .pw-home .hero-stat {
+    padding: var(--pw-space-3);
+  }
+  .pw-home .step-card {
+    padding: var(--pw-space-4);
+  }
+}

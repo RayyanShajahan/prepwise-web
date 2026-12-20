@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Analytics 4 (GA4) with Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K6P94Q968B"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-K6P94Q968B', { send_page_view: false });
+  </script>
+  <meta name="description" content="PrepWise Learning Academy: short, free lessons in Python, SQL, data structures and more, with examples, quizzes and flashcards.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Learning Academy — PrepWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="canonical" href="https://prepwises.online/academy">
+  <link rel="stylesheet" href="css/style.css?v=2.4">
+  <link rel="stylesheet" href="css/consent.css?v=2.5">
+  <link rel="stylesheet" href="css/site-theme.css?v=1.1">
+  <link rel="stylesheet" href="css/academy.css?v=1.4">
+</head>
+<body class="pw-site pw-academy">
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="logo-icon">P</span>
+        Prep<span class="logo-text-wise">Wise</span>
+      </a>
+      <div class="navbar-nav" id="navMenu">
+        <a href="companies.html">Companies</a>
+        <a href="quiz.html">Quizzes</a>
+        <a href="internships.html">Internships</a>
+        <a href="exams.html">GATE Prep</a>
+        <a href="code.html">Coding</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+  <main class="container ac-main" id="main">
+    <div id="academy"><p class="ac-card">Loading lessons…</p></div>
+    <noscript><p>The Learning Academy needs JavaScript.</p></noscript>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 PrepWise. Independent educational placement platform.</span>
+        <span>
+          <a href="privacy.html">Privacy</a> ·
+          <a href="terms.html">Terms</a> ·
+          <button type="button" class="open-consent-preferences" id="openConsentPreferences" style="background:none; border:none; color:inherit; padding:0; font:inherit; cursor:pointer;">Cookie Settings</button>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navMenu = document.getElementById('navMenu');
+    if (mobileMenuBtn && navMenu) {
+      mobileMenuBtn.addEventListener('click', () => navMenu.classList.toggle('open'));
+    }
+  </script>
+  <script src="js/public-config.js?v=2.4"></script>
+  <script src="js/consent.js?v=2.5"></script>
+  <script src="js/analytics.js?v=2.5"></script>
+  <script src="js/student.js?v=1.1"></script>
+  <script src="js/academy-revision.js?v=1.2"></script>
+  <script src="js/academy.js?v=1.7"></script>
+</body>
+</html>

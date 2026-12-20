@@ -1,0 +1,42 @@
+# Cloudflare Pages serves the repository root. These rules stop internal
+# documentation, AI tooling, database SQL and developer scripts from being
+# downloaded from the live site. Pages applies _redirects before static assets
+# ("always followed, regardless of whether or not an asset matches"). A 404 status
+# is not supported in _redirects, so requests go to the 404 page instead.
+# Requests handled by Pages Functions (/api/*) are not affected.
+# Verified by scripts/test_deploy_exclusions.js. Do not add advertising paths here.
+
+# Internal directories
+/docs/*           /404  302
+/scripts/*        /404  302
+/supabase/*       /404  302
+/functions/*      /404  302
+/.claude/*        /404  302
+/.agents/*        /404  302
+/.github/*        /404  302
+/data/imports/*   /404  302
+/data/backups/*   /404  302
+
+# AI instructions and internal documentation at the repository root
+/AGENTS.md                  /404  302
+/CLAUDE.md                  /404  302
+/agent-readme.md            /404  302
+/README.md                  /404  302
+/ADVERTISING_PLACEMENTS.md  /404  302
+/BEGINNER_GUIDE.md          /404  302
+/CURSOR_HANDOVER.md         /404  302
+/DATA_AND_CONTENT.md        /404  302
+/FINAL_DEPLOYMENT_GUIDE.md  /404  302
+/HOW_TO_RUN.md              /404  302
+/PHASE1_AUDIT.md            /404  302
+/PROJECT_SUMMARY.md         /404  302
+
+# Developer configuration templates and data-generation scripts
+/.gitignore                  /404  302
+/.env.example                /404  302
+/.dev.vars.example           /404  302
+/enrich_data.py              /404  302
+/enrich_fresher_roles.py     /404  302
+/generate_countries.py       /404  302
+/generate_extra_questions.py /404  302
+/update_country_mappings.py  /404  302

@@ -1,0 +1,391 @@
+/* ============================================================
+   PrepWise — site theme (all pages except the homepage)
+   Brings every inner page onto the homepage design system
+   (css/landing.css): ink navy, indigo, teal and amber; Bricolage
+   Grotesque display type; dark glass navigation; an aurora band
+   behind page headers; rounded cards with tinted shadows.
+
+   Scope: body.pw-site only. Loaded after style.css / page CSS.
+   Advertising and consent UI are deliberately left on their
+   original tokens and styles (see "Protected UI" below).
+   Performance: no new infinite animations; hovers use transform
+   and opacity only; heavy effects are static gradients.
+   ============================================================ */
+
+.pw-site {
+  --pw-ink: #0d1530;
+  --pw-ink-2: #18214a;
+  --pw-indigo: #4b3bd6;
+  --pw-indigo-deep: #3a2a9c;
+  --pw-indigo-soft: #eeebff;
+  --pw-teal: #0e7c86;
+  --pw-amber: #ffb547;
+  --pw-mint: #2fbf8a;
+  --pw-paper: #f4f6fb;
+  --pw-slate: #4a5578;
+  --pw-line: #dfe4f0;
+  --pw-display: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
+  --pw-shadow: 0 1px 2px rgba(13, 21, 48, 0.04), 0 8px 24px rgba(13, 21, 48, 0.06);
+  --pw-shadow-lift: 0 18px 40px rgba(13, 21, 48, 0.12);
+  --pw-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --pw-band: 250px;
+
+  /* Re-point the shared tokens used by style.css and inline styles. */
+  --color-primary: var(--pw-indigo);
+  --color-primary-dark: var(--pw-indigo-deep);
+  --color-primary-light: var(--pw-indigo-soft);
+  --color-secondary: var(--pw-teal);
+  --color-accent: var(--pw-teal);
+  --color-bg: var(--pw-paper);
+  --color-surface-alt: #eef1f8;
+  --color-border: var(--pw-line);
+  --color-border-dark: #c9d0e2;
+  --color-text: var(--pw-ink);
+  --color-text-secondary: var(--pw-slate);
+  --color-text-muted: #6b7591;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --shadow-card: var(--pw-shadow);
+  --shadow-card-hover: var(--pw-shadow-lift);
+
+  position: relative;
+  isolation: isolate;
+  background: var(--pw-paper);
+  color: var(--pw-ink);
+}
+
+/* ---------- Protected UI: keep consent and advertising exactly as before ---------- */
+.pw-site :is(.prepwise-consent-banner, .prepwise-consent-modal, .ad-slot, .adblock-banner, .ad-promo-floater-container) {
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-primary-light: #dbeafe;
+  --color-secondary: #7c3aed;
+  --color-accent: #06b6d4;
+  --color-bg: #fafafa;
+  --color-surface-alt: #f4f4f5;
+  --color-border: #e4e4e7;
+  --color-border-dark: #d4d4d8;
+  --color-text: #09090b;
+  --color-text-secondary: #52525b;
+  --color-text-muted: #71717a;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+  --shadow-card-hover: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+}
+
+/* ---------- Aurora band behind the page header (static, no animation) ---------- */
+.pw-site::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: var(--pw-band);
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 120% at 88% 0%, rgba(14, 124, 134, 0.55), transparent 60%),
+    radial-gradient(50% 140% at 8% 100%, rgba(75, 59, 214, 0.55), transparent 65%),
+    linear-gradient(160deg, #111a3f 0%, var(--pw-ink) 60%, #0a1026 100%);
+}
+.pw-site.pw-band-hero { --pw-band: 0px; }
+
+/* ---------- Typography ---------- */
+.pw-site :is(h1, h2, h3):not(:is(.prepwise-consent-banner, .prepwise-consent-modal, .ad-slot, .adblock-banner) *) {
+  font-family: var(--pw-display);
+  letter-spacing: -0.02em;
+}
+.pw-site :focus-visible { outline: 3px solid var(--pw-amber); outline-offset: 2px; }
+
+/* ---------- Navigation (matches the homepage) ---------- */
+.pw-site .navbar {
+  background: rgba(13, 21, 48, 0.88);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.pw-site .navbar-brand { color: #fff; font-family: var(--pw-display); font-weight: 800; gap: 0; }
+.pw-site .navbar-brand .logo-icon { margin-right: 10px; }
+.pw-site .navbar-brand:hover { color: #fff; }
+.pw-site .navbar-brand .logo-icon {
+  width: 34px; height: 34px; border: 0; border-radius: 10px;
+  background: linear-gradient(135deg, var(--pw-amber), #ff7a59);
+  color: var(--pw-ink); font-size: 1.05rem; font-weight: 800;
+  box-shadow: 0 6px 18px rgba(255, 181, 71, 0.35);
+}
+.pw-site .navbar-brand .logo-text-wise { background: none; color: inherit; padding: 0; margin: 0; font-weight: inherit; }
+.pw-site .navbar-nav a { color: rgba(255, 255, 255, 0.78); border-radius: 999px; padding: 8px 14px; }
+.pw-site .navbar-nav a:hover { color: #fff; background: rgba(255, 255, 255, 0.1); }
+.pw-site .navbar-nav a.active { color: var(--pw-ink); background: var(--pw-amber); }
+.pw-site .mobile-menu-btn { color: #fff; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 12px; width: 44px; height: 44px; align-items: center; justify-content: center; background: rgba(255, 255, 255, 0.06); }
+@media (max-width: 768px) {
+  .pw-site .navbar-nav.open {
+    background: rgba(13, 21, 48, 0.97);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0 0 18px 18px;
+    box-shadow: 0 24px 50px rgba(5, 8, 22, 0.45);
+    padding: 10px;
+  }
+  .pw-site .navbar-nav.open a { padding: 13px 16px; font-size: 1rem; }
+}
+
+/* ---------- Hiring ticker ---------- */
+.pw-site .news-ticker-bar {
+  background: rgba(10, 16, 38, 0.92);
+  border-bottom: 1px solid rgba(255, 181, 71, 0.35);
+  color: rgba(229, 234, 255, 0.86);
+}
+.pw-site .ticker-label { background: var(--pw-amber); color: var(--pw-ink); border-radius: 999px; padding: 3px 10px; font-weight: 800; letter-spacing: 0.02em; }
+
+/* ---------- Breadcrumb (sits on the aurora band) ---------- */
+.pw-site .breadcrumb { color: rgba(229, 234, 255, 0.7); padding: 18px 0 14px; }
+.pw-site .breadcrumb a { color: rgba(255, 255, 255, 0.9); }
+.pw-site .breadcrumb a:hover { color: var(--pw-amber); }
+.pw-site .breadcrumb .separator { color: rgba(229, 234, 255, 0.45); }
+
+/* ---------- Page hero (About, Contact, legal pages, directory) ---------- */
+.pw-site .hero {
+  position: relative; overflow: hidden; color: #fff; text-align: left;
+  padding: 72px 0 84px;
+  background:
+    radial-gradient(60% 120% at 92% 0%, rgba(14, 124, 134, 0.55), transparent 60%),
+    radial-gradient(50% 140% at 6% 100%, rgba(75, 59, 214, 0.6), transparent 65%),
+    linear-gradient(160deg, #111a3f 0%, var(--pw-ink) 60%, #0a1026 100%);
+}
+.pw-site .hero::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 80% at 70% 30%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 80% at 70% 30%, #000 20%, transparent 75%);
+}
+.pw-site .hero > .container { position: relative; z-index: 1; }
+.pw-site .hero h1 { color: #fff; font-size: clamp(2.3rem, 5vw, 3.8rem); line-height: 1.02; font-weight: 800; max-width: 16ch; margin: 0 0 18px; letter-spacing: -0.03em; text-wrap: balance; }
+.pw-site .hero p { color: rgba(229, 234, 255, 0.8); font-size: 1.08rem; line-height: 1.65; max-width: 60ch; margin: 0; }
+.pw-site .hero-badge {
+  background: rgba(255, 255, 255, 0.1) !important; color: #ffd796 !important; border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  text-transform: none; letter-spacing: 0; font-size: 0.88rem; font-weight: 600; padding: 6px 14px;
+}
+@media (max-width: 640px) {
+  .pw-site .hero { padding: 48px 0 60px; }
+  .pw-site .hero p br { display: none; }
+}
+
+/* ---------- Content articles (About, Contact, legal) ---------- */
+.pw-site main.container > article.question-card,
+.pw-site main.container > .question-card {
+  margin-top: -48px; position: relative; z-index: 2;
+  border-radius: 24px; border-color: var(--pw-line);
+  box-shadow: 0 30px 60px rgba(13, 21, 48, 0.1);
+}
+.pw-site article :is(h2, h3) { color: var(--pw-ink); }
+.pw-site article p, .pw-site article li { color: var(--pw-slate); }
+.pw-site article a:not([class]) { color: var(--pw-indigo); text-underline-offset: 3px; }
+
+/* ---------- Cards ---------- */
+.pw-site :is(.company-card, .company-header, .question-card, .step-card, .tabs-container, .quiz-header, .results-card) {
+  border-color: var(--pw-line);
+  border-radius: 20px;
+  box-shadow: var(--pw-shadow);
+}
+.pw-site .company-card { position: relative; transition: transform 0.3s var(--pw-ease), border-color 0.2s ease; }
+.pw-site .company-card::after {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  box-shadow: var(--pw-shadow-lift); opacity: 0; transition: opacity 0.3s ease;
+}
+.pw-site .company-card:hover { transform: translateY(-4px); border-color: #c9c2ff; box-shadow: var(--pw-shadow); }
+.pw-site .company-card:hover::after { opacity: 1; }
+
+/* ---------- Buttons, pills, tabs ---------- */
+.pw-site :is(.quiz-btn, .start-all-btn, .refresh-feed-btn, .clear-filters-btn, .saved-filter-toggle) { border-radius: 999px; font-weight: 700; }
+.pw-site .quiz-btn-primary, .pw-site .start-all-btn {
+  background: linear-gradient(135deg, var(--pw-amber), #ff9f5a) !important;
+  color: var(--pw-ink) !important; border: 0 !important;
+  box-shadow: 0 10px 24px rgba(255, 166, 77, 0.3);
+}
+.pw-site .quiz-btn-primary:hover, .pw-site .start-all-btn:hover { transform: translateY(-2px); }
+.pw-site .quiz-btn-secondary { background: #fff; color: var(--pw-ink); border: 1.5px solid var(--pw-line); }
+.pw-site .quiz-btn-secondary:hover { border-color: var(--pw-indigo); color: var(--pw-indigo); }
+
+.pw-site .level-pill { border-radius: 999px; border-color: var(--pw-line); color: var(--pw-slate); background: #fff; }
+.pw-site .level-pill:hover { border-color: var(--pw-indigo); color: var(--pw-indigo); }
+.pw-site .level-pill.active { background: var(--pw-ink); border-color: var(--pw-ink); color: #fff; }
+
+.pw-site .tabs-nav { gap: 4px; padding: 6px; border-bottom: 0; background: #eef1f8; border-radius: 16px; overflow-x: auto; }
+.pw-site .tab-btn { border: 0; margin: 0; border-radius: 12px; padding: 10px 16px; color: var(--pw-slate); }
+.pw-site .tab-btn:hover { color: var(--pw-ink); background: rgba(255, 255, 255, 0.7); }
+.pw-site .tab-btn.active { background: #fff; color: var(--pw-ink); box-shadow: 0 2px 8px rgba(13, 21, 48, 0.08); }
+
+/* ---------- Forms ---------- */
+.pw-site :is(input[type="text"], input[type="search"], input[type="email"], select, textarea):not(:is(.prepwise-consent-banner, .prepwise-consent-modal) *) {
+  border-radius: 12px;
+}
+.pw-site .filter-select { border-radius: 12px; border-color: var(--pw-line); min-height: 44px; }
+.pw-site .filter-search { border-radius: 14px; }
+.pw-site :is(input, select, textarea):focus { border-color: var(--pw-indigo); box-shadow: 0 0 0 4px rgba(75, 59, 214, 0.14); outline: none; }
+
+/* ---------- Loading and empty states ---------- */
+.pw-site .loading-spinner { color: var(--pw-slate); padding: 56px 16px; }
+.pw-site .spinner { border-color: rgba(75, 59, 214, 0.15); border-top-color: var(--pw-indigo); }
+.pw-site :is(.empty-state, .no-results) { border: 1.5px dashed #c9d0e2; border-radius: 20px; background: #fff; padding: 40px 24px; text-align: center; color: var(--pw-slate); }
+
+/* ---------- Footer (matches the homepage) ---------- */
+.pw-site .footer { background: var(--pw-ink); color: rgba(229, 234, 255, 0.68); padding: 64px 0 28px; }
+.pw-site .footer h3, .pw-site .footer h4 { color: #fff; }
+.pw-site .footer a, .pw-site .footer .open-consent-preferences { color: rgba(229, 234, 255, 0.7) !important; }
+.pw-site .footer a:hover, .pw-site .footer .open-consent-preferences:hover { color: #fff !important; }
+.pw-site .footer-bottom { border-top-color: rgba(255, 255, 255, 0.1); }
+
+/* ============================================================
+   Page: Companies directory (companies.html)
+   ============================================================ */
+.pw-directory .hero { padding: 64px 0 120px; }
+.pw-directory .dir-kicker { color: #ffd796; font-weight: 600; margin: 0 0 14px; }
+.pw-directory .dir-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.pw-directory .dir-meta span {
+  font-size: 0.9rem; font-weight: 600; color: rgba(229, 234, 255, 0.88);
+  padding: 8px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.pw-directory .filter-section { position: relative; z-index: 3; margin-top: -84px; background: transparent; border: 0; padding: 0; }
+.pw-directory .filter-bar {
+  background: rgba(255, 255, 255, 0.97); border: 1px solid var(--pw-line); border-radius: 24px;
+  padding: 18px; box-shadow: 0 30px 60px rgba(13, 21, 48, 0.12);
+}
+.pw-directory .filter-search { min-height: 52px; background: var(--pw-paper); border: 1px solid var(--pw-line); }
+.pw-directory .companies-section { padding-top: 32px; }
+.pw-directory .companies-grid { gap: 18px; }
+.pw-directory .how-it-works { background: #fff; }
+.pw-directory .mnc-news-section { background: var(--pw-paper); }
+@media (max-width: 640px) {
+  .pw-directory .hero { padding: 44px 0 100px; }
+  .pw-directory .filter-bar { padding: 14px; border-radius: 20px; }
+}
+
+/* ============================================================
+   Page: Company profile (company.html)
+   ============================================================ */
+.pw-company { --pw-band: 300px; }
+.pw-company .company-header { border-radius: 24px; padding: 32px; box-shadow: 0 30px 60px rgba(13, 21, 48, 0.12); }
+.pw-company .company-header h1 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); line-height: 1.08; }
+.pw-company :is(.company-stat, .stat-box, .company-stats > div) { border-radius: 16px; }
+.pw-company .tabs-container { background: #fff; padding: 10px; }
+@media (max-width: 640px) {
+  .pw-company { --pw-band: 260px; }
+  .pw-company .company-header { padding: 22px 18px; border-radius: 20px; }
+}
+
+/* ============================================================
+   Page: Quiz and results (quiz.html)
+   ============================================================ */
+.pw-quiz { --pw-band: 290px; }
+.pw-quiz .quiz-header { border-radius: 24px; box-shadow: 0 30px 60px rgba(13, 21, 48, 0.12); }
+.pw-quiz .question-card { border-radius: 22px; padding: 28px; }
+.pw-quiz .option-btn { border-radius: 14px; border-color: var(--pw-line); min-height: 54px; transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.2s var(--pw-ease); }
+.pw-quiz .option-btn:hover:not(:disabled) { border-color: var(--pw-indigo); background: #f7f6ff; transform: translateX(3px); }
+.pw-quiz .option-btn.correct { border-color: var(--pw-mint); background: #e9fbf3; }
+.pw-quiz .option-btn.incorrect, .pw-quiz .option-btn.wrong { border-color: #f26b6b; background: #fff1f1; }
+.pw-quiz .progress-bar { height: 8px; background: #e6e9f4; }
+.pw-quiz .progress-fill { background: linear-gradient(90deg, var(--pw-indigo), var(--pw-teal)); }
+.pw-quiz .results-score {
+  font-family: var(--pw-display); font-weight: 800; letter-spacing: -0.03em;
+  background: linear-gradient(135deg, var(--pw-indigo), var(--pw-teal)); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.pw-quiz .results-cat-track { border-radius: 999px; background: #e6e9f4; }
+.pw-quiz .results-cat-bar { border-radius: 999px; background: linear-gradient(90deg, var(--pw-indigo), var(--pw-teal)); }
+.pw-quiz .next-step-link { border-radius: 16px; border-color: var(--pw-line); transition: transform 0.25s var(--pw-ease), border-color 0.2s ease; }
+.pw-quiz .next-step-link:hover { transform: translateY(-3px); border-color: var(--pw-indigo); }
+.pw-quiz :is(.quiz-landing-start, .quiz-landing-list a, .quiz-landing-item) { border-radius: 16px; }
+@media (max-width: 640px) {
+  .pw-quiz { --pw-band: 250px; }
+  .pw-quiz .question-card { padding: 20px 16px; border-radius: 18px; }
+}
+
+/* ============================================================
+   Page: Internships (internships.html)
+   The ticker, navigation and filter deck share one dark band.
+   ============================================================ */
+.pw-internships { --pw-band: 0px; }
+.pw-internships .filter-section-pinned {
+  background: linear-gradient(180deg, #121b42, #0f1736);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+.pw-internships .filter-section-pinned :is(.loc-pill, .global-loc-pill) {
+  background: rgba(255, 255, 255, 0.07); border-color: rgba(255, 255, 255, 0.16); color: rgba(229, 234, 255, 0.9);
+}
+.pw-internships .filter-section-pinned :is(.loc-pill, .global-loc-pill):hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.pw-internships .filter-section-pinned :is(.loc-pill.active, .loc-pill[aria-pressed="true"]) { background: var(--pw-amber); border-color: var(--pw-amber); color: var(--pw-ink); }
+.pw-internships .filter-section-pinned .location-count { background: rgba(255, 255, 255, 0.14); color: inherit; }
+.pw-internships .filter-section-pinned :is(.location-search-wrap, select) { background: rgba(255, 255, 255, 0.95); }
+.pw-internships .filter-section-pinned :is(label, span, summary, p, .discovery-label, .loc-row-label) { color: rgba(229, 234, 255, 0.85); }
+.pw-internships .filter-section-pinned :is(.location-search-wrap) span { color: inherit; }
+.pw-internships .navbar .filter-search { background: rgba(255, 255, 255, 0.95); border: 0; }
+.pw-internships .saved-filter-toggle { background: rgba(255, 255, 255, 0.08); color: #fff; border: 1px solid rgba(255, 255, 255, 0.18); }
+.pw-internships .saved-filter-toggle[aria-pressed="true"] { background: var(--pw-amber); color: var(--pw-ink); }
+.pw-internships .feed-h1 { font-family: var(--pw-display); font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em; }
+.pw-internships .intern-card { border-radius: 20px; border-color: var(--pw-line); }
+.pw-internships .intern-card:hover { border-color: #c9c2ff; }
+.pw-internships .apply-now-btn { border-radius: 999px; background: var(--pw-ink); color: #fff; }
+.pw-internships .apply-now-btn:hover { background: var(--pw-indigo); color: #fff; }
+.pw-internships .prep-crosslink-banner {
+  border-radius: 24px; border: 0; color: #fff;
+  background: radial-gradient(80% 140% at 100% 0%, rgba(14, 124, 134, 0.6), transparent 60%), linear-gradient(140deg, var(--pw-indigo-deep), var(--pw-ink));
+}
+.pw-internships .prep-crosslink-banner :is(strong, span) { color: inherit; }
+.pw-internships .prep-crosslink-banner span { color: rgba(229, 234, 255, 0.8); }
+
+/* ============================================================
+   Page: 404
+   ============================================================ */
+.pw-404 { --pw-band: 100vh; }
+
+/* Skip link (keyboard users) */
+.pw-site .pw-skip-link { position: absolute; left: 16px; top: -60px; z-index: 300; background: var(--pw-amber); color: var(--pw-ink); font-weight: 700; padding: 10px 16px; border-radius: 10px; }
+.pw-site .pw-skip-link:focus { top: 12px; }
+
+/* 404: content sits on the full-height aurora band */
+.pw-404 main.container { --color-text: #fff; --color-text-secondary: rgba(229, 234, 255, 0.8); }
+.pw-404 main h1 { font-size: clamp(2.4rem, 6vw, 4rem) !important; letter-spacing: -0.03em; }
+.pw-404 main .btn {
+  display: inline-flex; align-items: center; min-height: 48px; border-radius: 999px; text-decoration: none;
+}
+.pw-404 main .btn-primary { background: linear-gradient(135deg, var(--pw-amber), #ff9f5a); color: var(--pw-ink); }
+.pw-404 main .btn-secondary { background: rgba(255, 255, 255, 0.1); color: #fff; border: 1px solid rgba(255, 255, 255, 0.25); }
+.pw-404 .footer { background: rgba(10, 16, 38, 0.85); }
+
+/* ---------- Review fixes (2026-12-09) ---------- */
+/* Companies: style.css makes .filter-section sticky with top: 64px; with
+   position: relative that offset pushed the panel over the first cards. */
+.pw-directory .filter-section { top: auto; }
+
+/* Quiz company picker: sits in a white card over the band, like the quiz header. */
+.pw-quiz .quiz-landing {
+  background: #fff; border: 1px solid var(--pw-line); border-radius: 24px;
+  padding: 28px; box-shadow: 0 30px 60px rgba(13, 21, 48, 0.1);
+}
+.pw-quiz .quiz-landing-title { font-size: clamp(1.6rem, 4vw, 2.2rem); letter-spacing: -0.02em; }
+.pw-quiz .quiz-landing-start { background: var(--pw-ink); }
+.pw-quiz .quiz-landing-start:hover { background: var(--pw-indigo); }
+@media (max-width: 640px) {
+  .pw-quiz .quiz-landing { padding: 20px 16px; border-radius: 20px; }
+}
+
+/* Internships: the filter deck scrolls away instead of staying pinned under
+   the navigation (it covered most of the feed, especially on phones).
+   The navigation bar with the search box stays at the top. */
+.pw-internships .filter-section-pinned { position: relative; top: auto; z-index: 1; }
+
+/* Top menu: with GATE Prep and Coding it needs about 1280px, so narrower desktops use the menu button. */
+.pw-site .navbar-nav a { white-space: nowrap; }
+@media (min-width: 1280px) {
+  .pw-site .navbar-nav { gap: 2px; }
+  .pw-site .navbar-nav a { padding: 8px 11px; }
+}
+@media (min-width: 769px) and (max-width: 1279px) {
+  .pw-site .navbar-nav { display: none; }
+  .pw-site .navbar-nav.open {
+    display: flex; flex-direction: column; align-items: stretch; position: absolute; top: 100%; right: 16px; min-width: 240px; z-index: 1001; padding: 10px;
+    background: rgba(13, 21, 48, 0.97); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; box-shadow: 0 24px 50px rgba(5, 8, 22, 0.45);
+  }
+  .pw-site .navbar-nav.open a { padding: 12px 16px; font-size: 1rem; }
+  .pw-site .mobile-menu-btn { display: flex; margin-left: auto; }
+}

@@ -1,0 +1,72 @@
+/* ============================================================
+   PrepWise Design Tokens (v1)
+   Namespaced (--pw-*) and scoped to the homepage root (.pw-home)
+   so no other page or existing --color-* token is affected.
+   ============================================================ */
+.pw-home {
+  /* Brand */
+  --pw-yellow-500: #facc15;   /* primary brand yellow (existing) */
+  --pw-yellow-300: #fde047;
+  --pw-yellow-100: #fef9c3;
+  --pw-yellow-50:  #fefce8;
+  --pw-yellow-ink: #713f12;   /* text on pale yellow, AA 7:1+ */
+  --pw-black:      #09090b;   /* near-black (existing) */
+  --pw-ink-800:    #18181b;
+  --pw-white:      #ffffff;
+
+  /* Neutral roles */
+  --pw-color-bg:        #fafaf9;
+  --pw-color-surface:   #ffffff;
+  --pw-color-surface-2: #f4f4f5;
+  --pw-color-border:    #e4e4e7;
+  --pw-color-border-strong: #a1a1aa;
+  --pw-color-text:      #09090b;  /* 19:1 on white */
+  --pw-color-text-2:    #3f3f46;  /* 10:1 on white */
+  --pw-color-text-muted:#52525b;  /* 7.7:1 on white */
+
+  /* Semantic roles */
+  --pw-color-accent:       var(--pw-yellow-500);
+  --pw-color-on-accent:    var(--pw-black);
+  --pw-color-emphasis-bg:  var(--pw-black);
+  --pw-color-on-emphasis:  var(--pw-white);
+  --pw-focus-ring:         0 0 0 3px var(--pw-white), 0 0 0 6px var(--pw-black);
+
+  /* Typography (reuses the already-loaded Inter) */
+  --pw-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --pw-text-xs:   0.78rem;
+  --pw-text-sm:   0.875rem;
+  --pw-text-md:   1rem;
+  --pw-text-lg:   1.125rem;
+  --pw-text-xl:   clamp(1.4rem, 2.6vw, 1.75rem);
+  --pw-text-display: clamp(2.1rem, 5.4vw, 3.6rem);
+  --pw-leading-tight: 1.1;
+  --pw-leading-body:  1.65;
+  --pw-tracking-tight: -0.035em;
+  --pw-tracking-label: 0.08em;
+
+  /* Spacing (4px base) */
+  --pw-space-1: 0.25rem;
+  --pw-space-2: 0.5rem;
+  --pw-space-3: 0.75rem;
+  --pw-space-4: 1rem;
+  --pw-space-6: 1.5rem;
+  --pw-space-8: 2rem;
+  --pw-space-12: 3rem;
+  --pw-space-16: 4rem;
+  --pw-section-y: clamp(3rem, 7vw, 5rem);
+
+  /* Shape & depth */
+  --pw-radius-sm: 8px;
+  --pw-radius-md: 12px;
+  --pw-radius-lg: 18px;
+  --pw-radius-pill: 999px;
+  --pw-shadow-1: 0 1px 2px rgba(9, 9, 11, 0.06), 0 1px 3px rgba(9, 9, 11, 0.04);
+  --pw-shadow-2: 0 12px 28px -10px rgba(9, 9, 11, 0.18), 0 4px 10px -6px rgba(9, 9, 11, 0.08);
+  --pw-shadow-brand: 4px 4px 0 var(--pw-black);
+
+  /* Motion */
+  --pw-ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --pw-dur-fast: 160ms;
+  --pw-dur-base: 260ms;
+  --pw-dur-enter: 560ms;
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Analytics 4 (GA4) with Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K6P94Q968B"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-K6P94Q968B', { send_page_view: false });
+  </script>
+  <meta name="description" content="Page not found — PrepWise interview preparation and aptitude practice.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Page Not Found (404) — PrepWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/site-theme.css?v=1.1">
+</head>
+<body class="pw-site pw-404">
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" role="navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="logo-icon">P</span>
+        Prep<span class="logo-text-wise">Wise</span>
+      </a>
+      <div class="navbar-nav" id="navMenu">
+        <a href="companies.html">Companies</a>
+        <a href="quiz.html">Quizzes</a>
+        <a href="internships.html">Internships</a>
+        <a href="exams.html">GATE Prep</a>
+        <a href="code.html">Coding</a>
+        <a href="index.html#mncNewsSection">📰 MNC News</a>
+        <a href="about.html">About</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- ========== 404 CONTENT ========== -->
+  <main class="container" style="padding: var(--space-3xl) var(--space-md); text-align: center; min-height: 60vh; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+    <div style="font-size: 4rem; line-height: 1; margin-bottom: var(--space-md);">🔍</div>
+    <h1 style="font-size: 2.25rem; font-weight: 800; margin-bottom: var(--space-sm); color: var(--color-text);">Page Not Found</h1>
+    <p style="font-size: 1.1rem; color: var(--color-text-secondary); max-width: 540px; margin-bottom: var(--space-xl);">
+      The page or interview quiz you are looking for does not exist or may have been moved.
+    </p>
+    <div style="display: flex; gap: var(--space-md); flex-wrap: wrap; justify-content: center;">
+      <a href="companies.html" class="btn btn-primary" style="padding: 12px 24px; font-weight: 600;">← Explore 22 MNCs</a>
+      <a href="about.html" class="btn btn-secondary" style="padding: 12px 24px; font-weight: 600;">About PrepWise</a>
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:var(--space-sm); border:none; padding-top:0;">
+        <span>&copy; 2026 PrepWise. Independent educational placement platform.</span>
+        <div style="display:flex; gap:var(--space-md); flex-wrap:wrap;">
+          <a href="companies.html" style="color:var(--color-text-muted);">Companies</a>
+          <a href="about.html" style="color:var(--color-text-muted);">About</a>
+          <a href="contact.html" style="color:var(--color-text-muted);">Contact</a>
+          <a href="privacy.html" style="color:var(--color-text-muted);">Privacy</a>
+          <a href="terms.html" style="color:var(--color-text-muted);">Terms</a>
+          <a href="disclaimer.html" style="color:var(--color-text-muted);">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navMenu = document.getElementById('navMenu');
+    if (mobileMenuBtn && navMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        navMenu.classList.toggle('open');
+      });
+    }
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,15 @@
+/* Company page: follow + open listings (Phase 4). Mobile first. */
+.company-hiring { margin: 14px 0 4px; padding: 16px; border-radius: 18px; background: #fff; border: 1px solid #e3e7f0; box-shadow: 0 6px 20px rgba(13, 21, 48, 0.06); }
+.ch-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px 16px; }
+.ch-head h2 { margin: 0; font-size: 1.15rem; color: #0d1530; }
+.ch-head p { margin: 4px 0 0; color: #4a5368; font-size: 0.9rem; line-height: 1.5; }
+.ch-follow { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 112px; padding: 0 18px; border-radius: 999px; border: 1.5px solid #4f46e5; background: #4f46e5; color: #fff; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+.ch-follow[aria-pressed="true"] { background: #fff; color: #4f46e5; }
+.ch-follow:focus-visible, .ch-list a:focus-visible { outline: 3px solid #4f46e5; outline-offset: 2px; }
+.company-hiring h3 { margin: 14px 0 8px; font-size: 0.95rem; color: #0d1530; }
+.ch-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.ch-list li > a, .ch-news li { display: grid; gap: 2px; padding: 10px 12px; border-radius: 12px; background: #f6f7fb; color: #0d1530; text-decoration: none; }
+.ch-list li > a:hover { background: #eef0ff; }
+.ch-list span { color: #4a5368; font-size: 0.85rem; }
+.ch-more { display: inline-block; margin-top: 10px; color: #4f46e5; font-weight: 700; text-decoration: none; }
+@media (min-width: 760px) { .ch-list:not(.ch-news) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

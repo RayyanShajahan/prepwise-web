@@ -1,0 +1,422 @@
+{
+ "id": "gate-cs-2027",
+ "exam": "GATE",
+ "paper": "CS",
+ "year": 2027,
+ "title": "Computer Science and Information Technology",
+ "organiser": "IIT Madras",
+ "source": {
+  "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CS_GATE2027_Syllabus.pdf",
+  "page": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+  "fileDate": "2026-11-09",
+  "verified": "2026-12-10"
+ },
+ "examDates": [
+  "2027-02-06",
+  "2027-02-07",
+  "2027-02-13",
+  "2027-02-14",
+  "2027-02-20",
+  "2027-02-21"
+ ],
+ "examDatesSource": "https://gate2027.iitm.ac.in/important_dates",
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Engineering Mathematics",
+   "officialText": "Discrete Mathematics: Propositional and first order logic. Sets, relations, functions, partial orders and lattices. Monoids, Groups. Graphs: connectivity, matching, colouring. Combinatorics: counting, recurrence relations, generating functions. Linear Algebra: Matrices, determinants, system of linear equations, eigenvalues and eigenvectors, LU decomposition. Calculus: Limits, continuity and differentiability, Maxima and minima, Mean value theorem, Integration. Probability and Statistics: Random variables, Uniform, normal, exponential, Poisson and binomial distributions. Mean, median, mode and standard deviation. Conditional probability and Bayes theorem.",
+   "topics": [
+    {
+     "id": "s1-t1",
+     "title": "Propositional and first order logic",
+     "group": "Discrete Mathematics"
+    },
+    {
+     "id": "s1-t2",
+     "title": "Sets, relations, functions, partial orders and lattices",
+     "group": "Discrete Mathematics"
+    },
+    {
+     "id": "s1-t3",
+     "title": "Monoids, Groups",
+     "group": "Discrete Mathematics"
+    },
+    {
+     "id": "s1-t4",
+     "title": "Graphs: connectivity, matching, colouring",
+     "group": "Discrete Mathematics"
+    },
+    {
+     "id": "s1-t5",
+     "title": "Combinatorics: counting, recurrence relations, generating functions",
+     "group": "Discrete Mathematics"
+    },
+    {
+     "id": "s1-t6",
+     "title": "Matrices, determinants",
+     "group": "Linear Algebra"
+    },
+    {
+     "id": "s1-t7",
+     "title": "system of linear equations",
+     "group": "Linear Algebra"
+    },
+    {
+     "id": "s1-t8",
+     "title": "eigenvalues and eigenvectors",
+     "group": "Linear Algebra"
+    },
+    {
+     "id": "s1-t9",
+     "title": "LU decomposition",
+     "group": "Linear Algebra"
+    },
+    {
+     "id": "s1-t10",
+     "title": "Limits, continuity and differentiability",
+     "group": "Calculus"
+    },
+    {
+     "id": "s1-t11",
+     "title": "Maxima and minima",
+     "group": "Calculus"
+    },
+    {
+     "id": "s1-t12",
+     "title": "Mean value theorem",
+     "group": "Calculus"
+    },
+    {
+     "id": "s1-t13",
+     "title": "Integration",
+     "group": "Calculus"
+    },
+    {
+     "id": "s1-t14",
+     "title": "Random variables",
+     "group": "Probability and Statistics"
+    },
+    {
+     "id": "s1-t15",
+     "title": "Uniform, normal, exponential, Poisson and binomial distributions",
+     "group": "Probability and Statistics"
+    },
+    {
+     "id": "s1-t16",
+     "title": "Mean, median, mode and standard deviation",
+     "group": "Probability and Statistics"
+    },
+    {
+     "id": "s1-t17",
+     "title": "Conditional probability and Bayes theorem",
+     "group": "Probability and Statistics"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Digital Logic",
+   "officialText": "Boolean algebra and minimization – algebraic technique, Karnaugh map, tabular method. Design of combinational and sequential circuits. Number representation and arithmetic (fixed and floating point).",
+   "topics": [
+    {
+     "id": "s2-t1",
+     "title": "Boolean algebra and minimization – algebraic technique, Karnaugh map, tabular method"
+    },
+    {
+     "id": "s2-t2",
+     "title": "Design of combinational and sequential circuits"
+    },
+    {
+     "id": "s2-t3",
+     "title": "Number representation and arithmetic (fixed and floating point)"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Computer Organization and Architecture",
+   "officialText": "Instruction set and addressing modes. Design of arithmetic and logic unit (ALU). Design of control unit – hardwired and microprogrammed. Memory interfacing and hierarchy: performance, cache memory mapping. I/O interface (interrupt and DMA). Instruction pipelining, pipeline hazards.",
+   "topics": [
+    {
+     "id": "s3-t1",
+     "title": "Instruction set and addressing modes"
+    },
+    {
+     "id": "s3-t2",
+     "title": "Design of arithmetic and logic unit (ALU)"
+    },
+    {
+     "id": "s3-t3",
+     "title": "Design of control unit – hardwired and microprogrammed"
+    },
+    {
+     "id": "s3-t4",
+     "title": "Memory interfacing and hierarchy: performance, cache memory mapping"
+    },
+    {
+     "id": "s3-t5",
+     "title": "I/O interface (interrupt and DMA)"
+    },
+    {
+     "id": "s3-t6",
+     "title": "Instruction pipelining, pipeline hazards"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Programming and Data Structures",
+   "officialText": "Programming in C. Recursion. Arrays, stacks, queues, linked lists, trees, binary search trees, binary heaps, graphs.",
+   "topics": [
+    {
+     "id": "s4-t1",
+     "title": "Programming in C",
+     "exercises": [
+      "c-array-max"
+     ]
+    },
+    {
+     "id": "s4-t2",
+     "title": "Recursion"
+    },
+    {
+     "id": "s4-t3",
+     "title": "Arrays",
+     "lessons": [
+      "dsa-arrays"
+     ],
+     "exercises": [
+      "js-two-sum-sorted"
+     ]
+    },
+    {
+     "id": "s4-t4",
+     "title": "stacks, queues",
+     "exercises": [
+      "js-balanced-brackets"
+     ]
+    },
+    {
+     "id": "s4-t5",
+     "title": "linked lists"
+    },
+    {
+     "id": "s4-t6",
+     "title": "trees, binary search trees, binary heaps"
+    },
+    {
+     "id": "s4-t7",
+     "title": "graphs"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Algorithms",
+   "officialText": "Searching, sorting, hashing. Asymptotic worst case time and space complexity. Algorithm design techniques: greedy, dynamic programming and divide-and-conquer. Graph traversals, minimum spanning trees, shortest paths.",
+   "topics": [
+    {
+     "id": "s5-t1",
+     "title": "Searching",
+     "lessons": [
+      "dsa-binary-search"
+     ],
+     "exercises": [
+      "js-binary-search"
+     ]
+    },
+    {
+     "id": "s5-t2",
+     "title": "sorting"
+    },
+    {
+     "id": "s5-t3",
+     "title": "hashing"
+    },
+    {
+     "id": "s5-t4",
+     "title": "Asymptotic worst case time and space complexity",
+     "lessons": [
+      "dsa-big-o"
+     ]
+    },
+    {
+     "id": "s5-t5",
+     "title": "Algorithm design techniques: greedy, dynamic programming and divide-and-conquer"
+    },
+    {
+     "id": "s5-t6",
+     "title": "Graph traversals, minimum spanning trees, shortest paths"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Theory of Computation",
+   "officialText": "Regular expressions and finite automata. Context-free grammars and push-down automata. Regular and context-free languages, pumping lemma. Turing machines and undecidability.",
+   "topics": [
+    {
+     "id": "s6-t1",
+     "title": "Regular expressions and finite automata"
+    },
+    {
+     "id": "s6-t2",
+     "title": "Context-free grammars and push-down automata"
+    },
+    {
+     "id": "s6-t3",
+     "title": "Regular and context-free languages, pumping lemma"
+    },
+    {
+     "id": "s6-t4",
+     "title": "Turing machines and undecidability"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Compiler Design",
+   "officialText": "Lexical analysis, parsing, syntax-directed translation. Runtime environments. Intermediate code generation. Local optimisation, Data flow analyses: constant propagation, liveness analysis, common sub expression elimination.",
+   "topics": [
+    {
+     "id": "s7-t1",
+     "title": "Lexical analysis"
+    },
+    {
+     "id": "s7-t2",
+     "title": "parsing"
+    },
+    {
+     "id": "s7-t3",
+     "title": "syntax-directed translation"
+    },
+    {
+     "id": "s7-t4",
+     "title": "Runtime environments"
+    },
+    {
+     "id": "s7-t5",
+     "title": "Intermediate code generation"
+    },
+    {
+     "id": "s7-t6",
+     "title": "Local optimisation"
+    },
+    {
+     "id": "s7-t7",
+     "title": "Data flow analyses: constant propagation, liveness analysis, common sub expression elimination"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Operating System",
+   "officialText": "System calls, processes, threads, inter-process communication, concurrency and synchronization. Deadlock. CPU and I/O scheduling. Memory management and virtual memory. File systems.",
+   "topics": [
+    {
+     "id": "s8-t1",
+     "title": "System calls, processes, threads"
+    },
+    {
+     "id": "s8-t2",
+     "title": "inter-process communication"
+    },
+    {
+     "id": "s8-t3",
+     "title": "concurrency and synchronization"
+    },
+    {
+     "id": "s8-t4",
+     "title": "Deadlock"
+    },
+    {
+     "id": "s8-t5",
+     "title": "CPU and I/O scheduling"
+    },
+    {
+     "id": "s8-t6",
+     "title": "Memory management and virtual memory"
+    },
+    {
+     "id": "s8-t7",
+     "title": "File systems"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Databases",
+   "officialText": "ER-model. Relational model: relational algebra, tuple calculus, SQL. Integrity constraints, normal forms. File organization, indexing (e.g., B and B+ trees). Transactions and concurrency control.",
+   "topics": [
+    {
+     "id": "s9-t1",
+     "title": "ER-model"
+    },
+    {
+     "id": "s9-t2",
+     "title": "Relational model: relational algebra, tuple calculus"
+    },
+    {
+     "id": "s9-t3",
+     "title": "SQL",
+     "lessons": [
+      "sql-tables-select",
+      "sql-where-order",
+      "sql-aggregates",
+      "sql-joins"
+     ],
+     "exercises": [
+      "sql-top-students"
+     ]
+    },
+    {
+     "id": "s9-t4",
+     "title": "Integrity constraints, normal forms"
+    },
+    {
+     "id": "s9-t5",
+     "title": "File organization, indexing (e.g., B and B+ trees)"
+    },
+    {
+     "id": "s9-t6",
+     "title": "Transactions and concurrency control"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Computer Networks",
+   "officialText": "Principles of Layering; Basics of switching (circuit, packet and virtual circuit) and performance metrics; Data link layer: error detection, Medium Access Control, Ethernet; Distance vector and link state routing; IPv4 - Fragmentation, CIDR Notation, Network Address Translation; TCP- flow control and congestion control, socket API; DNS and HTTP.",
+   "topics": [
+    {
+     "id": "s10-t1",
+     "title": "Principles of Layering"
+    },
+    {
+     "id": "s10-t2",
+     "title": "Basics of switching (circuit, packet and virtual circuit) and performance metrics"
+    },
+    {
+     "id": "s10-t3",
+     "title": "Data link layer: error detection, Medium Access Control, Ethernet"
+    },
+    {
+     "id": "s10-t4",
+     "title": "Distance vector and link state routing"
+    },
+    {
+     "id": "s10-t5",
+     "title": "IPv4 - Fragmentation, CIDR Notation, Network Address Translation"
+    },
+    {
+     "id": "s10-t6",
+     "title": "TCP- flow control and congestion control, socket API"
+    },
+    {
+     "id": "s10-t7",
+     "title": "DNS and HTTP"
+    }
+   ]
+  }
+ ]
+}

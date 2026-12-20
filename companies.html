@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-adsense-account" content="ca-pub-5064047932463792">
+  <!-- Google Analytics 4 (GA4) with Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K6P94Q968B"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-K6P94Q968B', { send_page_view: false });
+  </script>
+  <meta name="description" content="Free company-specific interview preparation and aptitude tests for engineering and science graduates. No login required. Practice MCQs with step-by-step solutions for TCS, Infosys, Google, Microsoft, Amazon, and more.">
+  <meta name="keywords" content="interview preparation, aptitude test, placement preparation, TCS NQT, Infosys, Google interview, campus placement, MCQ practice, engineering placement">
+  <title>Companies — Test Patterns, Roles & Practice | PrepWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Companies — Test Patterns, Roles & Practice | PrepWise">
+  <meta property="og:description" content="Free company-specific interview preparation and aptitude tests for engineering and science graduates. No login required. Practice MCQs with step-by-step solutions for TCS, Infosys, Google, Microsoft, Amazon, and more.">
+  <meta property="og:url" content="https://prepwises.online/companies">
+  <link rel="canonical" href="https://prepwises.online/companies">
+  <link rel="stylesheet" href="css/style.css?v=3.0">
+  <link rel="stylesheet" href="css/consent.css?v=2.5">
+  <style>
+    /* Critical Mobile Filter Collapse Protection (Prevents flash of unstyled/uncollapsed content) */
+    @media (max-width: 768px) {
+      .mobile-filter-btn { display: inline-flex !important; }
+      .search-kbd { display: none !important; }
+      #mobileFilterPanel:not(.is-open) { display: none !important; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/site-theme.css?v=1.1">
+</head>
+<body class="pw-site pw-directory pw-band-hero">
+
+  <a class="pw-skip-link" href="#filterSection">Skip to company search</a>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" role="navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="logo-icon">P</span>
+        Prep<span class="logo-text-wise">Wise</span>
+      </a>
+      <div class="navbar-nav" id="navMenu">
+        <a href="companies.html" class="active">Companies</a>
+        <a href="quiz.html">Quizzes</a>
+        <a href="internships.html">Internships</a>
+        <a href="exams.html">GATE Prep</a>
+        <a href="code.html">Coding</a>
+        <a href="#mncNewsSection">📰 MNC News</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="about.html">About</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- ========== CURATED MNC HIRING TICKER (ROTATING) ========== -->
+  <div class="news-ticker-bar">
+    <div class="container" style="display:flex; align-items:center; gap:12px; width:100%;">
+      <span class="ticker-label">CURATED HIRING BULLETINS</span>
+      <div class="ticker-content" id="newsTickerText">
+        Loading curated MNC campus recruitment bulletins...
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========== DIRECTORY HEADER ========== -->
+  <section class="hero" aria-labelledby="dirTitle">
+    <div class="container">
+      <p class="dir-kicker">Company directory</p>
+      <h1 id="dirTitle">Find the company. Learn how it tests.</h1>
+      <p>Every profile covers hiring rounds, the test pattern, fresher roles and salary bands, and links to that company's timed quiz. Filter by country, sector or preparation level.</p>
+      <div class="dir-meta" aria-label="What each profile includes">
+        <span>Test patterns</span>
+        <span>Fresher roles and salary bands</span>
+        <span>Company-specific quizzes</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FILTER BAR ========== -->
+  <section class="filter-section" id="filterSection" tabindex="-1">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="filter-search-row">
+          <div class="filter-search">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" placeholder="Search companies, freshers roles, or tech stack..." aria-label="Search companies">
+            <kbd class="search-kbd" title="Press / to focus search">/</kbd>
+          </div>
+          <button type="button" class="mobile-filter-btn" id="mobileFilterToggle" aria-expanded="false" aria-controls="mobileFilterPanel" aria-label="Toggle filters">
+            <span class="filter-btn-icon">⚡</span>
+            <span>Filters</span>
+            <span class="filter-active-badge" id="filterActiveBadge" hidden>0</span>
+          </button>
+        </div>
+
+        <div class="filter-collapsible-panel" id="mobileFilterPanel">
+          <div class="filter-selects-row">
+            <select class="filter-select" id="countryFilter" aria-label="Filter by country">
+              <option value="">🌍 All Countries</option>
+              <!-- Loaded dynamically from data/countries.json without GDP numbers -->
+            </select>
+            <select class="filter-select" id="categoryFilter" aria-label="Filter by category">
+              <option value="">All Sectors</option>
+              <option value="Big Tech">Big Tech (FAANG / Product)</option>
+              <option value="IT Services">IT Services & Mass Hiring</option>
+              <option value="Consulting">Consulting & Digital</option>
+            </select>
+            <span class="filter-count" id="filterCount">Showing 22 companies</span>
+          </div>
+
+          <!-- Level Selector Pills -->
+          <div class="level-selector-bar">
+            <span style="font-size:0.8rem; font-weight:700; color:var(--color-text-muted);">Preparation Level:</span>
+            <button class="level-pill active" data-level="">All Levels</button>
+            <button class="level-pill" data-level="Beginner">🌱 Beginner (Foundational)</button>
+            <button class="level-pill" data-level="Intermediate">⚡ Intermediate (Campus Standard)</button>
+            <button class="level-pill" data-level="Advanced">⚔️ Advanced (High Package)</button>
+            <button class="level-pill pill-legend" data-level="Legend">👑 Legend (FAANG Tier)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COMPANIES GRID ========== -->
+  <section class="companies-section">
+    <div class="container">
+      <div class="companies-grid" id="companiesGrid">
+        <!-- Populated by JavaScript -->
+        <div class="loading-spinner">
+          <div class="spinner"></div>
+          <p>Loading companies...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== CURATED MNC HIRING NEWS SECTION ========== -->
+  <section class="mnc-news-section" id="mncNewsSection">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:var(--space-md); margin-bottom:var(--space-md);">
+        <div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="font-size:0.8rem; font-weight:800; text-transform:uppercase; color:#000000; letter-spacing:0.04em;">Curated Bulletins</span>
+          </div>
+          <h2 style="font-size:1.6rem; font-weight:900; color:#000000; margin-top:2px;">MNC Freshers Hiring News & Placement Dates</h2>
+          <p class="text-muted" style="font-size:0.9rem;">Curated campus drive and internship bulletins with their recorded dates. Always confirm details and availability on the employer's official site.</p>
+          <p id="newsRefreshStatus" class="text-muted" role="status" aria-live="polite" style="font-size:0.8rem; margin-top:4px;"></p>
+        </div>
+        <button id="refreshNewsBtn" style="background:#000000; color:#facc15; font-weight:800; font-size:0.85rem; padding:8px 16px; border-radius:var(--radius-lg); border:1.5px solid #facc15; display:inline-flex; align-items:center; gap:6px; cursor:pointer;">
+          🔄 Reload Bulletins
+        </button>
+      </div>
+
+      <!-- News Category Filter Pills -->
+      <div class="level-selector-bar" style="margin-bottom:var(--space-md);">
+        <button class="level-pill active" data-news-cat="all">All Bulletins</button>
+        <button class="level-pill" data-news-cat="Internships & PPO" style="background:#09090b; color:#facc15; border-color:#facc15;">🎯 Internships & PPOs</button>
+        <button class="level-pill" data-news-cat="Campus Drives">🎓 Campus Drives</button>
+        <button class="level-pill" data-news-cat="Big Tech">⭐ Big Tech Hires</button>
+        <button class="level-pill" data-news-cat="Hiring News">📢 Massive Openings</button>
+        <button class="level-pill" data-news-cat="Syllabus Update">📝 Pattern Updates</button>
+      </div>
+
+      <!-- News Grid -->
+      <div class="mnc-news-grid" id="mncNewsGrid">
+        <div class="loading-spinner">
+          <div class="spinner"></div>
+          <p>Connecting to MNC recruitment wire...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <h2>How It Works</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Choose a Company</h3>
+          <p>Browse our curated list of top employers. Filter by region or category to find who you're preparing for.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Learn Their Process</h3>
+          <p>Read the company profile, understand the test pattern, number of rounds, and what to expect on the day.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Practice Questions</h3>
+          <p>Attempt company-specific MCQs across Aptitude, Reasoning, Verbal, and Technical categories with toggle solutions.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h3>Review & Improve</h3>
+          <p>Check your score, read step-by-step explanations, and move on to the next company or category.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid footer-grid-5">
+        <div class="footer-brand">
+          <h3>PrepWise</h3>
+          <p>Free, instant-access interview preparation for engineering and science graduates worldwide. No signup, no paywall — just practice.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Companies</h4>
+          <a href="company.html?id=tcs">TCS</a>
+          <a href="company.html?id=infosys">Infosys</a>
+          <a href="company.html?id=google">Google</a>
+          <a href="company.html?id=microsoft">Microsoft</a>
+          <a href="company.html?id=amazon">Amazon</a>
+        </div>
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <a href="#companiesGrid">Quantitative Aptitude</a>
+          <a href="#companiesGrid">Logical Reasoning</a>
+          <a href="#companiesGrid">Verbal Ability</a>
+          <a href="#companiesGrid">Technical</a>
+          <a href="quiz.html">Timed Mock Quizzes</a>
+        </div>
+        <div class="footer-links">
+          <h4>Internships</h4>
+          <a href="internships.html">All Live Internships</a>
+          <a href="internships.html?region=India">🇮🇳 India Internships</a>
+          <a href="internships.html?loc=Kerala">🌴 Kerala Drives</a>
+          <a href="internships.html?region=Remote%20Worldwide">🌐 Global Remote</a>
+        </div>
+        <div class="footer-links">
+          <h4>Trust &amp; Legal</h4>
+          <a href="about.html">About PrepWise</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="disclaimer.html">Disclaimer</a>
+          <button type="button" class="open-consent-preferences" id="openConsentPreferences" style="background:none; border:none; color:inherit; padding:0; font:inherit; cursor:pointer; text-align:left;">Cookie Settings</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 PrepWise. Independent educational placement platform.</span>
+        <span>Made with ❤️ for students and job seekers everywhere.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/public-config.js?v=2.4"></script>
+  <script src="js/consent.js?v=2.5"></script>
+  <script src="js/analytics.js?v=2.5"></script>
+  <script src="js/services/contentSource.js?v=1.0"></script>
+  <script src="js/app.js?v=2.4"></script>
+  <script src="js/news.js?v=2.4"></script>
+  <script src="js/home-stats.js?v=1.0"></script>
+  <script src="js/student.js?v=1.0"></script>
+</body>
+</html>

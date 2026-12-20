@@ -1,0 +1,288 @@
+[
+  {
+    "id": "news-intern-1",
+    "company": "Google",
+    "logo": "🔴",
+    "badge": "⭐ INTERNSHIP OPEN",
+    "isInternship": true,
+    "title": "Google Summer 2026 Software Engineer Internship (STEP & SWE)",
+    "summary": "Google opens applications for 2026 Student Training in Engineering Program (STEP) for 1st & 2nd year students and SWE Summer Internship for pre-final year students with direct conversion to full-time PPO.",
+    "category": "Internships & PPO",
+    "stipend": "$7,800 - $9,200 / month (US) · ₹1,10,000 - ₹1,35,000 / month (India)",
+    "duration": "10 - 12 Weeks (Summer 2026)",
+    "timestamp": "Just now",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "cutoff": "Currently enrolled in a Bachelor's or Master's STEM program; solid foundation in data structures & algorithms",
+    "applyLink": "https://careers.google.com/",
+    "link": "company.html?id=google"
+  },
+  {
+    "id": "news-intern-2",
+    "company": "Amazon",
+    "logo": "🟠",
+    "badge": "🚀 PPO TRACK",
+    "isInternship": true,
+    "title": "Amazon 6-Month & Summer SDE Internship Applications Live (AWS / Retail)",
+    "summary": "Amazon AWS and Global Consumer Technology invite 2026 & 2027 graduates for hands-on developer internships. Features dedicated mentor pairing, real cloud deployment ownership, and 85%+ PPO conversion rate.",
+    "category": "Internships & PPO",
+    "stipend": "$8,200 / month (US) · ₹80,000 - ₹1,10,000 / month (India)",
+    "duration": "Summer (2-3 Months) or 6-Month Spring/Fall Co-op",
+    "timestamp": "8 mins ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2026",
+      "2027"
+    ],
+    "cutoff": "Zero active backlogs; proficiency in Java, C++, or Python with object-oriented design fundamentals",
+    "applyLink": "https://www.amazon.jobs/",
+    "link": "company.html?id=amazon"
+  },
+  {
+    "id": "news-intern-3",
+    "company": "Microsoft",
+    "logo": "🟦",
+    "badge": "⭐ INTERNSHIP OPEN",
+    "isInternship": true,
+    "title": "Microsoft Explore & SWE University Internship 2026 Now Accepting Applications",
+    "summary": "Microsoft announces global student internship opportunities across Azure, Office 365, Copilot AI, and Windows engineering. Interns receive competitive monthly compensation, housing stipend, and travel coverage.",
+    "category": "Internships & PPO",
+    "stipend": "$7,500 - $8,800 / month (US) · ₹85,000 - ₹1,25,000 / month (India)",
+    "duration": "12 Weeks (May - August 2026)",
+    "timestamp": "15 mins ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2026",
+      "2027"
+    ],
+    "cutoff": "Pursuing degree in Computer Science, Software Engineering, or related circuit disciplines",
+    "applyLink": "https://careers.microsoft.com/",
+    "link": "company.html?id=microsoft"
+  },
+  {
+    "id": "news-intern-4",
+    "company": "Infosys",
+    "logo": "🔷",
+    "badge": "🌍 GLOBAL INTERNSHIP",
+    "isInternship": true,
+    "title": "Infosys InStep Flagship Global Internship Program 2026 Ranked #1 by Vault",
+    "summary": "Infosys invites engineering, science, and MBA students worldwide for InStep. Work on generative AI, autonomous robotics, cybersecurity, and digital platforms with airfare, luxury accommodation, and stipends fully paid.",
+    "category": "Internships & PPO",
+    "stipend": "₹45,000 - ₹65,000 / month + Full Accommodation & Travel Covered",
+    "duration": "8 - 12 Weeks (Multiple cohorts throughout 2026)",
+    "timestamp": "30 mins ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "cutoff": "Enrolled in recognized undergraduate or postgraduate university; strong academic record",
+    "applyLink": "https://www.infosys.com/careers.html",
+    "link": "company.html?id=infosys"
+  },
+  {
+    "id": "news-intern-5",
+    "company": "TCS",
+    "logo": "🔵",
+    "badge": "📢 INTERNSHIP DRIVE",
+    "isInternship": true,
+    "title": "TCS Research & Innovation Internship 2026 (Digital Labs & AI Systems)",
+    "summary": "TCS Research Labs invites pre-final and final year STEM scholars to work alongside scientists in Artificial Intelligence, Cyber-Physical Systems, and Quantum Computing with high pre-placement interview (PPI) rates.",
+    "category": "Internships & PPO",
+    "stipend": "₹35,000 - ₹50,000 / month (India)",
+    "duration": "2 - 6 Months",
+    "timestamp": "45 mins ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2025",
+      "2026"
+    ],
+    "cutoff": "Minimum 65% or 6.5 CGPA in current academic curriculum",
+    "applyLink": "https://www.tcs.com/careers",
+    "link": "company.html?id=tcs"
+  },
+  {
+    "id": "news-intern-6",
+    "company": "Samsung",
+    "logo": "🔵",
+    "badge": "🔬 R&D INTERNSHIP",
+    "isInternship": true,
+    "title": "Samsung PRISM & R&D Student Engineering Internship 2026",
+    "summary": "Samsung Research institutes (SRI) open project-based work and summer research internships for engineering college students in Computer Vision, 5G/6G Networks, and On-Device Generative AI.",
+    "category": "Internships & PPO",
+    "stipend": "₹60,000 - ₹90,000 / month (India) · $6,000 / month (Global)",
+    "duration": "2 - 6 Months",
+    "timestamp": "1 hour ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2026",
+      "2027"
+    ],
+    "cutoff": "B.Tech / M.Tech in CS, IT, Electronics with strong C++ or Python proficiency",
+    "applyLink": "https://www.samsung.com/us/careers/",
+    "link": "company.html?id=samsung"
+  },
+  {
+    "id": "news-intern-7",
+    "company": "IBM",
+    "logo": "🔵",
+    "badge": "⚡ EXTREME BLUE",
+    "isInternship": true,
+    "title": "IBM Extreme Blue & Cloud Client Engineering Internship 2026",
+    "summary": "IBM's premier incubator program for top university technical talent. Student teams develop commercial solutions around watsonx, hybrid cloud, and quantum computing with executive mentorship.",
+    "category": "Internships & PPO",
+    "stipend": "$6,800 / month (US) · ₹50,000 - ₹75,000 / month (India)",
+    "duration": "10 - 12 Weeks (Summer)",
+    "timestamp": "2 hours ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2026",
+      "2027"
+    ],
+    "cutoff": "Enrolled in Bachelor's or Master's program graduating in 2026 or 2027",
+    "applyLink": "https://www.ibm.com/careers",
+    "link": "company.html?id=ibm"
+  },
+  {
+    "id": "news-intern-8",
+    "company": "SAP",
+    "logo": "🔷",
+    "badge": "💼 iXp INTERNSHIP",
+    "isInternship": true,
+    "title": "SAP iXp (Internship Experience Project) 2026 Spring & Summer Cohort",
+    "summary": "Join SAP's flagship early-talent program. Interns build cloud enterprise software, participate in global design jams, and receive accelerated full-time Vocational Training / Early Talent hiring offers.",
+    "category": "Internships & PPO",
+    "stipend": "€1,800 - €2,400 / month (Europe) · ₹45,000 - ₹60,000 / month (India)",
+    "duration": "6 Months Co-op or 10-Week Summer",
+    "timestamp": "3 hours ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2025",
+      "2026"
+    ],
+    "cutoff": "Undergraduate or Graduate student in CS, Software Engineering, or Business Informatics",
+    "applyLink": "https://jobs.sap.com/",
+    "link": "company.html?id=sap"
+  },
+  {
+    "id": "news-1",
+    "company": "TCS",
+    "logo": "🔵",
+    "badge": "🔴 Live Drive",
+    "isInternship": false,
+    "title": "TCS NQT 2026 Batch Official Registration Window Opened Nationwide",
+    "summary": "Tata Consultancy Services announces national qualifier test dates for 2025 & 2026 engineering and science graduates for Ninja (₹3.6 - 4.5 LPA), Digital (₹7.5 - 9.0 LPA), and Prime (₹9.5 - 11.5 LPA) cadres.",
+    "category": "Campus Drives",
+    "timestamp": "3 hours ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2025",
+      "2026",
+      "2024"
+    ],
+    "cutoff": "60% or 6.0 CGPA throughout 10th, 12th, and UG",
+    "applyLink": "https://www.tcs.com/careers",
+    "link": "company.html?id=tcs"
+  },
+  {
+    "id": "news-2",
+    "company": "Infosys",
+    "logo": "🔷",
+    "badge": "📢 Massive Hiring",
+    "isInternship": false,
+    "title": "Infosys to Recruit 15,000+ Freshers for System Engineer & SP Roles",
+    "summary": "Infosys CEO confirms accelerated fresher induction pipeline through InfyTQ and campus recruitment drives. Specialist Programmer (SP) packages benchmarked up to ₹9.5 - 14 LPA for top performers.",
+    "category": "Hiring News",
+    "timestamp": "4 hours ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2025",
+      "2026"
+    ],
+    "cutoff": "All B.E/B.Tech/MCA/M.Sc students with zero active backlogs",
+    "applyLink": "https://www.infosys.com/careers.html",
+    "link": "company.html?id=infosys"
+  },
+  {
+    "id": "news-3",
+    "company": "Google",
+    "logo": "🔴",
+    "badge": "⭐ High Package",
+    "isInternship": false,
+    "title": "Google Opens 2026 University Graduate Software Engineer Applications",
+    "summary": "Google has opened applications for early-career software engineers and student researchers across Mountain View, Seattle, New York, Bengaluru, and Hyderabad. Average fresher base compensation exceeds $145,000 / ₹24 - 36 LPA.",
+    "category": "Big Tech",
+    "timestamp": "5 hours ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2025",
+      "2026"
+    ],
+    "cutoff": "Strong foundations in Data Structures, Algorithms, and System Concurrency",
+    "applyLink": "https://careers.google.com/",
+    "link": "company.html?id=google"
+  },
+  {
+    "id": "news-4",
+    "company": "Accenture",
+    "logo": "🟣",
+    "badge": "🔥 Mass Recruitment",
+    "isInternship": false,
+    "title": "Accenture Launches ASE & Advanced ASE Mega Off-Campus Assessment",
+    "summary": "Accenture begins national cognitive and technical assessments for Associate Software Engineers (ASE). Hiring package revised to ₹4.5 - 6.5 LPA for ASE and ₹6.5 - 11 LPA for Advanced ASE tracks.",
+    "category": "Campus Drives",
+    "timestamp": "6 hours ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2025",
+      "2026",
+      "2024"
+    ],
+    "cutoff": "65% or 6.5 CGPA in current degree; max 1 active backlog allowed",
+    "applyLink": "https://www.accenture.com/us-en/careers",
+    "link": "company.html?id=accenture"
+  },
+  {
+    "id": "news-5",
+    "company": "Microsoft",
+    "logo": "🟦",
+    "badge": "⭐ High Package",
+    "isInternship": false,
+    "title": "Microsoft College Hire Program 2026 Inviting CS & Circuit Branch Grads",
+    "summary": "Microsoft announces university recruiting loop for SDE-1 roles. New hires receive comprehensive signing bonus, stock grant, and starting salary benchmarked at $160,000 / ₹22 - 35 LPA.",
+    "category": "Big Tech",
+    "timestamp": "7 hours ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2025",
+      "2026"
+    ],
+    "cutoff": "Graduating by mid-2026 with accredited CS or related degree",
+    "applyLink": "https://careers.microsoft.com/",
+    "link": "company.html?id=microsoft"
+  },
+  {
+    "id": "news-8",
+    "company": "Cognizant",
+    "logo": "🔶",
+    "badge": "📢 Drive Active",
+    "isInternship": false,
+    "title": "Cognizant GenC & GenC Next Drive: Over 20,000 Fresher Openings",
+    "summary": "Cognizant begins registration for GenC (₹4.0 LPA), GenC Elevate (₹4.25 LPA), and GenC Next (₹6.75 - 9.0 LPA) developer roles with hands-on Automata Fix coding evaluations.",
+    "category": "Campus Drives",
+    "timestamp": "8 hours ago",
+    "date": "Nov 2026",
+    "eligibleBatches": [
+      "2025",
+      "2026"
+    ],
+    "cutoff": "Minimum 60% in 10th, 12th, Diploma, and Graduation",
+    "applyLink": "https://careers.cognizant.com/",
+    "link": "company.html?id=cognizant"
+  }
+]

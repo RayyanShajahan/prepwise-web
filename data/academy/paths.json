@@ -1,0 +1,261 @@
+{
+  "paths": [
+    {
+      "id": "artificial-intelligence",
+      "title": "Artificial Intelligence",
+      "summary": "From what an AI system is to building and judging one responsibly.",
+      "stages": [
+        {
+          "level": "Beginner",
+          "hours": "15-20",
+          "objectives": [
+            "Describe an AI system as an agent acting in an environment",
+            "Choose a search method for a small problem",
+            "Represent facts and rules so a program can reason over them"
+          ],
+          "topics": [
+            {
+              "title": "Introduction to AI",
+              "lessons": []
+            },
+            {
+              "title": "Intelligent agents",
+              "lessons": []
+            },
+            {
+              "title": "Search algorithms",
+              "lessons": []
+            },
+            {
+              "title": "Knowledge representation",
+              "lessons": []
+            }
+          ],
+          "project": {
+            "title": "Route finder",
+            "brief": "Find the shortest route on a grid map with walls.",
+            "steps": [
+              "Represent the map as a grid in Python",
+              "Solve it with breadth-first search",
+              "Add A* with the Manhattan distance and compare how many cells each visits",
+              "Write down when A* stops being optimal"
+            ],
+            "doneWhen": "Both searches return a shortest route on five maps you did not use while writing the code."
+          }
+        },
+        {
+          "level": "Intermediate",
+          "hours": "25-30",
+          "objectives": [
+            "Split data so a model is judged on examples it has not seen",
+            "Explain what training a neural network changes",
+            "Say when deep learning is not worth its cost"
+          ],
+          "topics": [
+            {
+              "title": "Machine learning fundamentals",
+              "lessons": [
+                "ml-train-test"
+              ]
+            },
+            {
+              "title": "Neural networks",
+              "lessons": []
+            },
+            {
+              "title": "Deep learning",
+              "lessons": []
+            }
+          ],
+          "project": {
+            "title": "Handwritten digit classifier",
+            "brief": "Train and honestly evaluate a classifier on a public digits dataset.",
+            "steps": [
+              "Hold out a test set before looking at the data",
+              "Train a simple baseline (logistic regression)",
+              "Train a small neural network and compare",
+              "Inspect the digits both models get wrong"
+            ],
+            "doneWhen": "You report test accuracy for both models and explain at least three mistakes."
+          }
+        },
+        {
+          "level": "Advanced",
+          "hours": "30-40",
+          "objectives": [
+            "Prepare text and images for a model",
+            "Explain how a large language model produces an answer and why it can be wrong",
+            "Check a system for bias, privacy and misuse before shipping it"
+          ],
+          "topics": [
+            {
+              "title": "Natural language processing",
+              "lessons": []
+            },
+            {
+              "title": "Computer vision",
+              "lessons": []
+            },
+            {
+              "title": "Generative AI and LLMs",
+              "lessons": []
+            },
+            {
+              "title": "AI ethics and responsible AI",
+              "lessons": []
+            },
+            {
+              "title": "Practical AI projects",
+              "lessons": []
+            }
+          ],
+          "project": {
+            "title": "Question answering over your notes",
+            "brief": "Answer questions from your own study notes and show where each answer came from.",
+            "steps": [
+              "Split the notes into passages",
+              "Retrieve the passages closest to a question",
+              "Generate or extract an answer that cites the passage",
+              "Write ten test questions, including two the notes cannot answer"
+            ],
+            "doneWhen": "Every answer cites a passage, and the two unanswerable questions are refused."
+          }
+        }
+      ]
+    },
+    {
+      "id": "data-science",
+      "title": "Data Science",
+      "summary": "Python, data cleaning, statistics, SQL and modelling, with a project at each level.",
+      "stages": [
+        {
+          "level": "Beginner",
+          "hours": "25-30",
+          "objectives": [
+            "Write small Python programs",
+            "Query one table with SQL",
+            "Load and inspect a dataset"
+          ],
+          "topics": [
+            {
+              "title": "Python for data science",
+              "lessons": [
+                "python-variables-types",
+                "python-decisions",
+                "python-loops",
+                "python-functions",
+                "python-lists-strings"
+              ]
+            },
+            {
+              "title": "SQL for data analysis",
+              "lessons": [
+                "sql-tables-select",
+                "sql-where-order",
+                "sql-aggregates",
+                "sql-joins"
+              ]
+            },
+            {
+              "title": "NumPy",
+              "lessons": []
+            },
+            {
+              "title": "Pandas",
+              "lessons": []
+            }
+          ],
+          "project": {
+            "title": "Marks report",
+            "brief": "Summarise a class marks sheet with Python and again with SQL.",
+            "steps": [
+              "Read a CSV of students, subjects and marks",
+              "Compute average and highest mark per subject in Python",
+              "Load the same data into SQLite and repeat with GROUP BY",
+              "Compare the two results"
+            ],
+            "doneWhen": "Python and SQL give identical figures."
+          }
+        },
+        {
+          "level": "Intermediate",
+          "hours": "25-30",
+          "objectives": [
+            "Handle missing and inconsistent values and say what you changed",
+            "Explore a dataset before modelling it",
+            "Read a distribution and a confidence interval correctly"
+          ],
+          "topics": [
+            {
+              "title": "Data cleaning",
+              "lessons": []
+            },
+            {
+              "title": "Exploratory data analysis",
+              "lessons": []
+            },
+            {
+              "title": "Statistics and probability",
+              "lessons": []
+            },
+            {
+              "title": "Data visualisation",
+              "lessons": []
+            }
+          ],
+          "project": {
+            "title": "Clean and explain a public dataset",
+            "brief": "Take one messy public dataset and produce a short, honest report.",
+            "steps": [
+              "Record the source and licence",
+              "List every cleaning decision",
+              "Make four labelled charts, each answering one question",
+              "State what the data cannot show"
+            ],
+            "doneWhen": "Someone else can rerun your steps and get the same charts."
+          }
+        },
+        {
+          "level": "Advanced",
+          "hours": "30-40",
+          "objectives": [
+            "Build and evaluate a predictive model without leaking test data",
+            "Explain when data no longer fits on one machine",
+            "Express a grouped aggregation in PySpark"
+          ],
+          "topics": [
+            {
+              "title": "Machine learning",
+              "lessons": [
+                "ml-train-test"
+              ]
+            },
+            {
+              "title": "Big data fundamentals",
+              "lessons": []
+            },
+            {
+              "title": "PySpark",
+              "lessons": []
+            },
+            {
+              "title": "Practical data science projects",
+              "lessons": []
+            }
+          ],
+          "project": {
+            "title": "End-to-end prediction",
+            "brief": "Predict one outcome from a public dataset and defend the result.",
+            "steps": [
+              "Define the question and the metric first",
+              "Build a baseline",
+              "Improve it using only the training data",
+              "Rebuild one aggregation in PySpark in local mode"
+            ],
+            "doneWhen": "The final model beats the baseline on a test set used once."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /functions/
+
+Sitemap: https://prepwises.online/sitemap.xml

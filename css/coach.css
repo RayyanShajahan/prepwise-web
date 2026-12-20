@@ -1,0 +1,45 @@
+/* AI Placement Coach. Colours and cards come from site-theme.css and account.css. */
+.coach-wrap { max-width: 820px; margin: 0 auto; }
+.coach-paused { margin: 14px 0; padding: 14px 16px; border-radius: 12px; background: #fff7df; color: #5b4300; }
+.coach-wrap h1 { font-family: var(--pw-display); color: var(--pw-ink); font-size: 1.7rem; margin: 0 0 6px; }
+.coach-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin: 0 0 10px; }
+.coach-bar .acct-hint { margin: 0; }
+.coach-bar div { display: flex; gap: 14px; }
+.coach-bar .acct-link { min-height: 40px; }
+
+.coach-log { display: flex; flex-direction: column; gap: 10px; margin-bottom: 12px; }
+.coach-log:empty { margin: 0; }
+.coach-msg { max-width: 90%; border-radius: 16px; padding: 10px 14px; line-height: 1.6; color: var(--pw-ink); overflow-wrap: anywhere; }
+.coach-msg-user { align-self: flex-end; background: var(--pw-indigo-soft); }
+.coach-msg-assistant { align-self: flex-start; background: var(--pw-paper); border: 1px solid var(--pw-line); }
+.coach-msg p, .coach-msg ul, .coach-msg ol { margin: 0 0 8px; color: inherit; }
+.coach-msg ul, .coach-msg ol { padding-left: 20px; }
+.coach-msg p:last-child, .coach-msg ul:last-child, .coach-msg ol:last-child { margin-bottom: 0; }
+.coach-plain { white-space: pre-wrap; }
+.coach-msg pre { background: var(--pw-ink); color: #eef1ff; border-radius: 10px; padding: 10px 12px; overflow-x: auto; font-size: 0.84rem; margin: 0 0 8px; overflow-wrap: normal; }
+.coach-msg code { font-family: ui-monospace, Consolas, monospace; }
+.coach-who { display: block; font-size: 0.74rem; font-weight: 700; color: var(--pw-slate); }
+.coach-note { display: block; margin-top: 6px; color: var(--pw-teal); font-weight: 600; }
+.coach-msg.is-waiting { color: var(--pw-slate); font-style: italic; }
+.coach-divider { text-align: center; font-size: 0.78rem; color: var(--pw-slate); border-top: 1px dashed var(--pw-line); padding-top: 6px; }
+
+.coach-starters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.coach-starters button { font: inherit; font-size: 0.88rem; text-align: left; background: #fff; color: var(--pw-indigo-deep); border: 1px solid var(--pw-line); border-radius: 999px; padding: 8px 14px; min-height: 40px; cursor: pointer; }
+.coach-starters button:hover, .coach-starters button:focus-visible { border-color: var(--pw-indigo); }
+.coach-starters[hidden] { display: none; }
+
+.coach-status { border-radius: 12px; padding: 10px 14px; background: var(--pw-indigo-soft); color: var(--pw-ink); margin: 0 0 10px; }
+.coach-status.is-error { background: #fdeceb; }
+.coach-status.is-limit { background: #fff3dc; }
+
+.coach-form { display: flex; gap: 8px; align-items: flex-end; }
+.coach-form textarea { flex: 1; min-width: 0; font: inherit; font-size: 16px; border: 1px solid var(--pw-line); border-radius: 14px; padding: 10px 12px; resize: vertical; min-height: 48px; max-height: 240px; }
+.coach-form .quiz-btn { min-height: 48px; }
+.coach-context { display: flex; gap: 8px; align-items: flex-start; font-size: 0.86rem; color: var(--pw-slate); margin: 10px 0 0; }
+.coach-context input { margin-top: 4px; }
+
+/* Site-wide mobile rules stretch buttons and inputs; the composer needs them compact. */
+.coach-wrap .coach-form .quiz-btn { width: auto; flex: 0 0 auto; margin: 0; padding-left: 18px; padding-right: 18px; }
+.coach-wrap .coach-form textarea { width: auto; margin: 0; }
+.coach-wrap .coach-context { flex-direction: row; flex-wrap: nowrap; }
+.coach-wrap .coach-context input { width: 18px; height: 18px; min-height: 0; flex: 0 0 18px; margin: 3px 0 0; }

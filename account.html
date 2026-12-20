@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Analytics 4 (GA4) with Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K6P94Q968B"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-K6P94Q968B', { send_page_view: false });
+  </script>
+  <meta name="description" content="Optional PrepWise student account: keep quiz results, saved internships and preferences on every device.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Sign in — PrepWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="canonical" href="https://prepwises.online/account">
+  <link rel="stylesheet" href="css/style.css?v=2.4">
+  <link rel="stylesheet" href="css/consent.css?v=2.5">
+  <link rel="stylesheet" href="css/site-theme.css?v=1.1">
+  <link rel="stylesheet" href="css/account.css?v=1.5">
+</head>
+<body class="pw-site pw-band-hero pw-account" data-account-page="account">
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="logo-icon">P</span>
+        Prep<span class="logo-text-wise">Wise</span>
+      </a>
+      <div class="navbar-nav" id="navMenu">
+        <a href="companies.html">Companies</a>
+        <a href="quiz.html">Quizzes</a>
+        <a href="internships.html">Internships</a>
+        <a href="exams.html">GATE Prep</a>
+        <a href="code.html">Coding</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+  <section class="hero acct-hero">
+    <div class="container">
+      <h1>Keep your progress on every device</h1>
+      <p>An account is optional. Companies, quizzes and internships stay open to everyone. Sign in to keep your quiz history, saved internships and preferences in one place.</p>
+    </div>
+  </section>
+
+  <main class="container acct-main acct-signin" id="main">
+
+      <div class="acct-card acct-unavailable" data-when="unavailable" hidden>
+        <h2>Student accounts are coming soon</h2>
+        <p>Everything on PrepWise already works without an account: company guides, timed quizzes, internships and saving internships on this device.</p>
+        <div class="acct-actions"><a class="quiz-btn quiz-btn-primary" href="quiz.html">Practise a quiz</a><a class="quiz-btn quiz-btn-secondary" href="internships.html">Browse internships</a></div>
+      </div>
+      <div class="acct-card" data-when="ready" hidden>
+        <div class="acct-tabs" role="tablist" aria-label="Account">
+          <button type="button" role="tab" id="tabSignIn" aria-selected="true" aria-controls="signInForm">Sign in</button>
+          <button type="button" role="tab" id="tabSignUp" aria-selected="false" aria-controls="signUpForm">Create account</button>
+        </div>
+
+        <a class="acct-google" id="googleBtn" href="#" hidden>
+          <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+          Continue with Google
+        </a>
+        <p class="acct-divider" id="googleDivider" hidden><span>or use email</span></p>
+
+        <form id="signInForm" class="acct-form" role="tabpanel" aria-labelledby="tabSignIn" novalidate>
+          <label>Email<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+          <label>Password<input type="password" name="password" autocomplete="current-password" required minlength="8" maxlength="72"></label>
+          <button type="submit" class="quiz-btn quiz-btn-primary acct-submit">Sign in</button>
+          <button type="button" class="acct-link" id="forgotBtn">Forgot your password?</button>
+        </form>
+
+        <form id="signUpForm" class="acct-form" role="tabpanel" aria-labelledby="tabSignUp" hidden novalidate>
+          <label>Email<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+          <label>Password <span class="acct-hint">At least 8 characters</span><input type="password" name="password" autocomplete="new-password" required minlength="8" maxlength="72"></label>
+          <button type="submit" class="quiz-btn quiz-btn-primary acct-submit">Create account</button>
+          <p class="acct-fineprint">By creating an account you agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>. We never ask for your date of birth.</p>
+        </form>
+
+        <form id="recoverForm" class="acct-form" hidden novalidate>
+          <p class="acct-lead">Enter your email and we will send a link to set a new password.</p>
+          <label>Email<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+          <button type="submit" class="quiz-btn quiz-btn-primary acct-submit">Send reset link</button>
+          <button type="button" class="acct-link" id="backToSignIn">Back to sign in</button>
+        </form>
+
+        <form id="newPasswordForm" class="acct-form" hidden novalidate>
+          <p class="acct-lead">Choose a new password for your account.</p>
+          <label>New password <span class="acct-hint">At least 8 characters</span><input type="password" name="password" autocomplete="new-password" required minlength="8" maxlength="72"></label>
+          <button type="submit" class="quiz-btn quiz-btn-primary acct-submit">Save new password</button>
+        </form>
+
+        <p class="acct-status" id="accountStatus" role="status" aria-live="polite"></p>
+      </div>
+
+      <section class="acct-card acct-benefits" data-when="ready" hidden aria-labelledby="benefitsTitle">
+        <h2 id="benefitsTitle">Unlock your PrepWise experience</h2>
+        <p>Create a free account and take your placement preparation further.</p>
+        <div class="acct-benefit-feature">
+          <span class="acct-benefit-p" aria-hidden="true"><svg viewBox="0 0 64 70"><path d="M9 13Q9 6 16 6H37C51 6 60 15 60 28S51 50 37 50H28V61Q28 67 18.500 67T9 61Z" fill="#ffc92e" stroke="#d68f00" stroke-width="2" stroke-linejoin="round"/><g fill="#fff" stroke="#2a1d00" stroke-width="1.400"><circle cx="25" cy="22" r="9.500"/><circle cx="45" cy="22" r="9.500"/></g><circle cx="26" cy="23" r="4.400" fill="#140f00"/><circle cx="44" cy="23" r="4.400" fill="#140f00"/><path d="M28 37Q35 43 42 37" fill="none" stroke="#5a3a00" stroke-width="2.600" stroke-linecap="round"/></svg></span>
+          <div><h3>Your personal AI Placement Coach</h3><p>Ask questions, untangle difficult concepts, get code explained and plan your study. A set number of messages each day.</p></div>
+        </div>
+        <ul class="acct-benefit-list">
+          <li><span class="acct-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg></span><div><h3>Track your progress</h3><p>Keep your quiz results, see your weaker areas and watch yourself improve.</p></div></li>
+          <li><span class="acct-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span><div><h3>Personalised preparation</h3><p>Study suggestions and internships matched to your degree, year and interests.</p></div></li>
+          <li><span class="acct-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12v17l-6-4-6 4z"/></svg></span><div><h3>Save opportunities</h3><p>Save internships and follow companies, on any device you sign in to.</p></div></li>
+          <li><span class="acct-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/></svg></span><div><h3>Earn XP, gems and achievements</h3><p>Build streaks, take weekly challenges and follow your Placement Journey.</p></div></li>
+        </ul>
+      </section>
+
+      <section class="acct-card acct-guest" data-when="ready" hidden aria-labelledby="guestTitle">
+        <h2 id="guestTitle">On this device</h2>
+        <p id="guestSummary">Nothing saved on this device yet.</p>
+        <p class="acct-fineprint">After you sign in, your dashboard asks whether to add these to your account or discard them. Signing out removes your account's progress from this device.</p>
+      </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 PrepWise. Independent educational placement platform.</span>
+        <span>
+          <a href="privacy.html">Privacy</a> ·
+          <a href="terms.html">Terms</a> ·
+          <button type="button" class="open-consent-preferences" id="openConsentPreferences" style="background:none; border:none; color:inherit; padding:0; font:inherit; cursor:pointer;">Cookie Settings</button>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navMenu = document.getElementById('navMenu');
+    if (mobileMenuBtn && navMenu) {
+      mobileMenuBtn.addEventListener('click', () => navMenu.classList.toggle('open'));
+    }
+  </script>
+  <script src="js/public-config.js?v=2.4"></script>
+  <script src="js/consent.js?v=2.5"></script>
+  <script src="js/analytics.js?v=2.5"></script>
+  <script src="js/student.js?v=1.0"></script>
+  <script src="js/account-pages.js?v=1.3"></script>
+</body>
+</html>

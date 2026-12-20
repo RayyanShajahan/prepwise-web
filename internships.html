@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-adsense-account" content="ca-pub-5064047932463792">
+  <!-- Google Analytics 4 (GA4) with Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K6P94Q968B"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-K6P94Q968B', { send_page_view: false });
+  </script>
+  <meta name="description" content="PrepWise Internships — Live Indian & Global Internship Discovery Portal. Browse verified MNC and startup internship drives across Kerala, Bangalore, Pune, Mumbai, Delhi NCR, the US, UK, and Remote with direct career portal apply links.">
+  <meta name="keywords" content="PrepWise internships, India internships, Kerala internship, Kochi internship, Bangalore internship, Delhi NCR internship, MNC off-campus drives, startup internships, global remote internships">
+  <title>Internships &amp; Opportunities — PrepWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Internships &amp; Opportunities — PrepWise">
+  <meta property="og:description" content="Browse live India &amp; global internship drives with filters, bookmarks, and direct employer career portal links.">
+  <meta property="og:url" content="https://prepwises.online/internships">
+  <link rel="canonical" href="https://prepwises.online/internships">
+  <link rel="stylesheet" href="css/style.css?v=3.0">
+  <link rel="stylesheet" href="css/internships.css?v=3.6">
+  <link rel="stylesheet" href="css/consent.css?v=2.5">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://prepwises.online/internships#webpage",
+        "url": "https://prepwises.online/internships",
+        "name": "Internships & Opportunities — PrepWise",
+        "description": "Indian and global internship listings with direct links to official employer career portals.",
+        "isPartOf": { "@id": "https://prepwises.online/#website" }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="css/site-theme.css?v=1.1">
+</head>
+<body class="internships-page pw-site pw-internships">
+
+  <!-- ========== BREAKING / TRENDING DRIVES TICKER ========== -->
+  <div class="news-ticker-bar" role="region" aria-label="Breaking and trending internship drives">
+    <div class="container ticker-inner">
+      <span class="ticker-label"><span class="live-dot"></span> TRENDING INTERNSHIP DRIVES</span>
+      <div class="ticker-content" id="newsTickerText">
+        Loading live MNC &amp; Indian startup internship alerts...
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== COMPACT UNIFIED HEADER WITH SEARCH ========== -->
+  <header class="navbar navbar-compact" role="navigation" aria-label="Main navigation">
+    <div class="container navbar-feed-row">
+      <a href="index.html" class="navbar-brand">
+        <span class="logo-icon">P</span>
+        <span>Prep<span class="logo-text-wise">Wise</span></span>
+      </a>
+
+      <div class="header-search-wrap">
+        <div class="filter-search header-search">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search company, role, or city (e.g., Kochi, Google, AI)..." aria-label="Search internships by company, role, or city">
+          <kbd class="search-kbd" title="Press / to focus search">/</kbd>
+        </div>
+      </div>
+
+      <div class="navbar-actions">
+        <button type="button" class="saved-filter-toggle" id="savedFilterToggle" aria-pressed="false" title="Show saved internships">
+          🔖 <span>Saved</span> <span class="saved-count" id="savedCount">0</span>
+        </button>
+        <div class="navbar-nav" id="navMenu">
+          <a href="companies.html">Companies</a>
+          <a href="quiz.html">Quizzes</a>
+          <a href="internships.html" class="active">Internships</a>
+          <a href="exams.html">GATE Prep</a>
+          <a href="code.html">Coding</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== PINNED REGION & INTERNSHIP DISCOVERY BAR ========== -->
+  <section class="filter-section filter-section-pinned" id="filterSection" aria-label="Internship filters">
+    <div class="container">
+      <div class="discovery-search-row">
+        <label class="location-search-wrap" for="locationSearchInput">
+          <span aria-hidden="true">📍</span>
+          <input type="search" id="locationSearchInput" list="locationSuggestions" placeholder="Search Country, City, or Region..." aria-label="Search country, city, state, or region">
+        </label>
+        <datalist id="locationSuggestions"></datalist>
+        <div class="region-pill-bar" id="regionFilterBar" role="group" aria-label="Filter internships by region">
+          <button type="button" class="loc-pill active" data-region="all" aria-pressed="true">All Regions</button>
+          <button type="button" class="loc-pill" data-region="India" aria-pressed="false">🇮🇳 India</button>
+          <button type="button" class="loc-pill" data-region="North America" aria-pressed="false">🌎 North America</button>
+          <button type="button" class="loc-pill" data-region="Europe &amp; UK" aria-pressed="false">🇪🇺 Europe &amp; UK</button>
+          <button type="button" class="loc-pill" data-region="Asia-Pacific &amp; Middle East" aria-pressed="false">🌏 Asia-Pacific &amp; Middle East</button>
+          <button type="button" class="loc-pill" data-region="Remote Worldwide" aria-pressed="false">🌐 Remote Worldwide</button>
+        </div>
+      </div>
+
+      <div class="hub-discovery-row">
+        <span class="filter-row-label">India hubs</span>
+        <div class="location-pill-bar" id="locationFilterBar" role="group" aria-label="Popular Indian internship hubs">
+          <button type="button" class="loc-pill loc-pill-featured" data-loc="Kerala" title="Kochi, Trivandrum, Kozhikode">🌴 Kerala <span class="location-count" data-count-loc="Kerala">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Bangalore">Bangalore <span class="location-count" data-count-loc="Bangalore">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Pune">Pune <span class="location-count" data-count-loc="Pune">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Mumbai">Mumbai <span class="location-count" data-count-loc="Mumbai">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Delhi NCR">Delhi NCR <span class="location-count" data-count-loc="Delhi NCR">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Hyderabad">Hyderabad <span class="location-count" data-count-loc="Hyderabad">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Remote (India)">🇮🇳 India Remote <span class="location-count" data-count-loc="Remote (India)">0</span></button>
+        </div>
+      </div>
+
+      <div class="hub-discovery-row global-hubs-row">
+        <span class="filter-row-label">Top global hubs</span>
+        <div class="location-pill-bar" id="globalLocationFilterBar" role="group" aria-label="Popular global internship hubs">
+          <button type="button" class="loc-pill" data-loc="United States">🇺🇸 United States <span class="location-count" data-count-loc="United States">0</span></button>
+          <button type="button" class="loc-pill" data-loc="United Kingdom">🇬🇧 United Kingdom (London) <span class="location-count" data-count-loc="United Kingdom">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Germany">🇩🇪 Germany <span class="location-count" data-count-loc="Germany">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Australia">🇦🇺 Australia <span class="location-count" data-count-loc="Australia">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Canada">🇨🇦 Canada <span class="location-count" data-count-loc="Canada">0</span></button>
+          <button type="button" class="loc-pill" data-loc="UAE">🇦🇪 UAE (Dubai) <span class="location-count" data-count-loc="UAE">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Singapore">🇸🇬 Singapore <span class="location-count" data-count-loc="Singapore">0</span></button>
+          <button type="button" class="loc-pill" data-loc="Japan">🇯🇵 Japan <span class="location-count" data-count-loc="Japan">0</span></button>
+        </div>
+      </div>
+
+      <details class="discovery-more-filters" id="advancedFilters">
+        <summary>More student filters <span class="filter-active-badge" id="filterActiveBadge" hidden>0</span></summary>
+        <div class="discovery-filter-groups">
+          <div class="discovery-filter-group">
+            <span class="filter-row-label">Application status</span>
+            <div class="filter-chip-row" role="group" aria-label="Filter by application status">
+              <button type="button" class="filter-chip active" data-filter-group="status" data-filter="all">All</button>
+              <button type="button" class="filter-chip" data-filter-group="status" data-filter="open">Open</button>
+              <button type="button" class="filter-chip" data-filter-group="status" data-filter="upcoming">Upcoming</button>
+              <button type="button" class="filter-chip" data-filter-group="status" data-filter="unannounced">Not announced</button>
+              <button type="button" class="filter-chip" data-filter-group="status" data-filter="closed">Closed</button>
+              <button type="button" class="filter-chip" data-filter-group="status" data-filter="unverified">Not verified</button>
+            </div>
+          </div>
+          <div class="discovery-filter-group">
+            <span class="filter-row-label">Your year</span>
+            <div class="filter-chip-row" role="group" aria-label="Filter by academic year">
+              <button type="button" class="filter-chip active" data-filter-group="year" data-filter="all">All</button>
+              <button type="button" class="filter-chip" data-filter-group="year" data-filter="1">1st</button>
+              <button type="button" class="filter-chip" data-filter-group="year" data-filter="2">2nd</button>
+              <button type="button" class="filter-chip" data-filter-group="year" data-filter="3">3rd</button>
+              <button type="button" class="filter-chip" data-filter-group="year" data-filter="4">4th</button>
+              <button type="button" class="filter-chip" data-filter-group="year" data-filter="PG">Master's</button>
+            </div>
+          </div>
+          <div class="discovery-filter-group">
+            <span class="filter-row-label">Organisation type</span>
+            <div class="filter-chip-row" role="group" aria-label="Filter by organisation type">
+              <button type="button" class="filter-chip active" data-filter-group="org" data-filter="all">All</button>
+              <button type="button" class="filter-chip" data-filter-group="org" data-filter="Government">Government</button>
+              <button type="button" class="filter-chip" data-filter-group="org" data-filter="University">University</button>
+              <button type="button" class="filter-chip" data-filter-group="org" data-filter="Research institute">Research institute</button>
+              <button type="button" class="filter-chip" data-filter-group="org" data-filter="Company">Company</button>
+            </div>
+          </div>
+          <div class="discovery-filter-group">
+            <span class="filter-row-label">Company</span>
+            <div class="filter-chip-row" role="group" aria-label="Filter by company tier">
+              <button type="button" class="filter-chip active" data-filter-group="tier" data-filter="all">All</button>
+              <button type="button" class="filter-chip" data-filter-group="tier" data-filter="MNC">MNCs</button>
+              <button type="button" class="filter-chip" data-filter-group="tier" data-filter="Startup/SME">Indian Startups &amp; SMEs</button>
+            </div>
+          </div>
+          <div class="discovery-filter-group">
+            <span class="filter-row-label">Compensation</span>
+            <div class="filter-chip-row" role="group" aria-label="Filter by compensation">
+              <button type="button" class="filter-chip active" data-filter-group="compensation" data-filter="all">All</button>
+              <button type="button" class="filter-chip" data-filter-group="compensation" data-filter="paid">Paid Only</button>
+              <button type="button" class="filter-chip" data-filter-group="compensation" data-filter="high">High Stipend</button>
+            </div>
+          </div>
+          <div class="discovery-filter-group">
+            <span class="filter-row-label">Work mode</span>
+            <div class="filter-chip-row" role="group" aria-label="Filter by work mode">
+              <button type="button" class="filter-chip active" data-filter-group="workMode" data-filter="all">All</button>
+              <button type="button" class="filter-chip" data-filter-group="workMode" data-filter="Remote">Remote</button>
+              <button type="button" class="filter-chip" data-filter-group="workMode" data-filter="Hybrid">Hybrid</button>
+              <button type="button" class="filter-chip" data-filter-group="workMode" data-filter="On-site">On-Site</button>
+              <button type="button" class="filter-chip" data-filter-group="workMode" data-filter="Varies">Varies by role</button>
+            </div>
+          </div>
+          <div class="discovery-filter-group">
+            <span class="filter-row-label">Conversion &amp; timing</span>
+            <div class="filter-chip-row" role="group" aria-label="Filter by conversion or timing">
+              <button type="button" class="filter-chip active" data-filter-group="timing" data-filter="all">All</button>
+              <button type="button" class="filter-chip" data-filter-group="timing" data-filter="ppo">PPO Available</button>
+              <button type="button" class="filter-chip" data-filter-group="timing" data-filter="closing">Closing Soon (48h)</button>
+              <button type="button" class="filter-chip" data-filter-group="timing" data-filter="summer">Summer / 6-Month</button>
+            </div>
+          </div>
+          <div class="discovery-filter-group">
+            <span class="filter-row-label">Domain track</span>
+            <div class="filter-chip-row" role="group" aria-label="Filter by domain">
+              <button type="button" class="filter-chip active" data-filter-group="domain" data-filter="all">All Tracks</button>
+              <button type="button" class="filter-chip" data-filter-group="domain" data-filter="Software / Web Dev">Software / Web</button>
+              <button type="button" class="filter-chip" data-filter-group="domain" data-filter="AI / Data Science">AI / Data Science</button>
+              <button type="button" class="filter-chip" data-filter-group="domain" data-filter="Core Engineering">Core Engineering</button>
+              <button type="button" class="filter-chip" data-filter-group="domain" data-filter="Product / Design">UI/UX &amp; Product</button>
+              <button type="button" class="filter-chip" data-filter-group="domain" data-filter="Business / Marketing">Business &amp; Marketing</button>
+              <button type="button" class="filter-chip" data-filter-group="domain" data-filter="Finance / Economics">Finance &amp; Economics</button>
+              <button type="button" class="filter-chip" data-filter-group="domain" data-filter="Marketing / Communications">Marketing &amp; Communications</button>
+              <button type="button" class="filter-chip" data-filter-group="domain" data-filter="Consulting / Strategy">Consulting &amp; Strategy</button>
+              <button type="button" class="filter-chip" data-filter-group="domain" data-filter="Research / Science">Research &amp; Science</button>
+            </div>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- ========== LIVE INTERNSHIP DISCOVERY FEED ========== -->
+  <main class="internship-feed-section" id="internshipFeedSection">
+    <div class="container">
+      <div class="feed-headline-row">
+        <div class="feed-headline-left">
+          <h1 class="feed-h1"><span class="live-dot"></span> Internships &amp; Opportunities</h1>
+          <span class="filter-count" id="filterCount" aria-live="polite">Loading internships...</span>
+        </div>
+        <div class="feed-actions">
+          <button type="button" class="clear-filters-btn" id="clearFiltersBtn" hidden>Reset All Filters</button>
+          <button type="button" id="refreshFeedBtn" class="refresh-feed-btn" title="Refresh internship feed">🔄 Refresh</button>
+          <label class="sort-control" for="sortSelect">Sort
+            <select id="sortSelect" aria-label="Sort internships">
+              <option value="newest">Newest First</option>
+              <option value="closing">Closing Soonest</option>
+              <option value="stipend">Highest Stipend</option>
+              <option value="duration">Longest Duration</option>
+              <option value="verified">Recently Verified</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="internship-feed-grid" id="internshipFeedGrid">
+        <div class="loading-spinner" style="grid-column: 1 / -1;">
+          <div class="spinner"></div>
+          <p>Fetching live India &amp; global internship drives...</p>
+        </div>
+      </div>
+
+      <div class="prep-crosslink-banner">
+        <div>
+          <strong>Preparing for an MNC Online Assessment?</strong>
+          <span>Practice company-specific aptitude &amp; technical MCQs before submitting your internship application.</span>
+        </div>
+        <div class="prep-crosslink-actions">
+          <a href="companies.html" class="quiz-btn quiz-btn-secondary">Explore 22 Companies</a>
+          <a href="quiz.html" class="quiz-btn quiz-btn-primary">Start Mock Quiz →</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Reserved non-intrusive ad slots (remain collapsed until enabled & consented) -->
+  <div class="ad-slot ad-slot-inline" id="ad-content-page" data-ad-slot="content-page" data-ad-trigger="after-company-grid" aria-label="Advertisement"></div>
+  <div class="ad-slot ad-slot-sticky ad-slot-sticky-desktop" id="ad-sticky-bottom-desktop" data-ad-slot="sticky-bottom-desktop" data-ad-trigger="after-page-load" data-ad-dismissible="true" aria-label="Advertisement">
+    <button class="ad-slot-close" type="button" aria-label="Close advertisement" hidden>×</button>
+  </div>
+  <div class="ad-slot ad-slot-sticky ad-slot-sticky-mobile" id="ad-sticky-bottom-mobile" data-ad-slot="sticky-bottom-mobile" data-ad-trigger="after-page-load" data-ad-dismissible="true" aria-label="Advertisement">
+    <button class="ad-slot-close" type="button" aria-label="Close advertisement" hidden>×</button>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>PrepWise</h3>
+          <p>Free placement preparation &amp; verified internship discovery for engineering and science students worldwide. Direct employer career links with zero login gates.</p>
+        </div>
+        <div class="footer-links">
+          <h4>India Hubs</h4>
+          <a href="#locationFilterBar" data-quick-loc="Kerala">Kerala (Kochi, TVM, Kozhikode)</a>
+          <a href="#locationFilterBar" data-quick-loc="Bangalore">Bangalore</a>
+          <a href="#locationFilterBar" data-quick-loc="Pune">Pune</a>
+          <a href="#locationFilterBar" data-quick-loc="Mumbai">Mumbai</a>
+          <a href="#locationFilterBar" data-quick-loc="Delhi NCR">Delhi NCR</a>
+          <a href="#locationFilterBar" data-quick-loc="Remote (India)">Remote (India)</a>
+        </div>
+        <div class="footer-links">
+          <h4>Global Hubs &amp; Prep</h4>
+          <a href="#globalLocationFilterBar" data-quick-loc="United States">United States</a>
+          <a href="#globalLocationFilterBar" data-quick-loc="United Kingdom">UK / London</a>
+          <a href="#globalLocationFilterBar" data-quick-loc="Australia">Australia</a>
+          <a href="companies.html">Company Preparation</a>
+          <a href="quiz.html">Timed Mock Quizzes</a>
+        </div>
+        <div class="footer-links">
+          <h4>Trust &amp; Legal</h4>
+          <a href="about.html">About PrepWise</a>
+          <a href="contact.html">Contact &amp; Submit Drive</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="disclaimer.html">Disclaimer</a>
+          <button type="button" class="open-consent-preferences" id="openConsentPreferences" style="background:none; border:none; color:inherit; padding:0; font:inherit; cursor:pointer; text-align:left;">Cookie Settings</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 PrepWise. Independent placement &amp; internship platform.</span>
+        <span>Apply links open official employer career portals directly.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification for copy link & bookmarks -->
+  <div class="copy-toast" id="copyToast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/public-config.js?v=2.5"></script>
+  <script src="js/consent.js?v=2.5"></script>
+  <script src="js/analytics.js?v=2.5"></script>
+  <script src="js/ad-registry.js?v=2.4"></script>
+  <script src="js/ad-loader.js?v=2.4"></script>
+  <script src="js/adsterra-config.js?v=2.4"></script>
+  <script src="js/adsterra-provider.js?v=2.4"></script>
+  <script src="js/services/internshipFeed.js?v=3.5"></script>
+  <script src="js/internship-programmes.js?v=1.0"></script>
+  <script src="js/internship-ticker.js?v=3.1"></script>
+  <script src="js/internships.js?v=3.6"></script>
+  <script src="js/student.js?v=1.0"></script>
+</body>
+</html>

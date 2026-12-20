@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Analytics 4 (GA4) with Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K6P94Q968B"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-K6P94Q968B', { send_page_view: false });
+  </script>
+  <meta name="description" content="Complete company profile, interview test pattern, and practice aptitude MCQs with step-by-step solutions.">
+  <title>Company Profile — PrepWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="canonical" id="canonicalLink" href="https://prepwises.online/company">
+  <link rel="stylesheet" href="css/style.css?v=2.4">
+  <link rel="stylesheet" href="css/consent.css?v=2.5">
+  <link rel="stylesheet" href="css/site-theme.css?v=1.1">
+  <link rel="stylesheet" href="css/company-hiring.css?v=1.0">
+</head>
+<body class="pw-site pw-company">
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" role="navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="logo-icon">P</span>
+        Prep<span class="logo-text-wise">Wise</span>
+      </a>
+      <div class="navbar-nav" id="navMenu">
+        <a href="companies.html">Companies</a>
+        <a href="quiz.html">Quizzes</a>
+        <a href="internships.html">Internships</a>
+        <a href="exams.html">GATE Prep</a>
+        <a href="code.html">Coding</a>
+        <a href="index.html#mncNewsSection">📰 MNC News</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="about.html">About</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- ========== CURATED MNC HIRING TICKER ========== -->
+  <div class="news-ticker-bar">
+    <div class="container" style="display:flex; align-items:center; gap:12px; width:100%;">
+      <span class="ticker-label">CURATED HIRING BULLETINS</span>
+      <div class="ticker-content" id="newsTickerText">
+        Loading curated campus recruitment bulletins...
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== BREADCRUMB ========== -->
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="separator">›</span>
+      <span id="breadcrumbCompany">Company</span>
+    </div>
+  </div>
+
+  <!-- ========== COMPANY HEADER ========== -->
+  <section class="container">
+    <div class="company-header" id="companyHeader">
+      <div class="loading-spinner">
+        <div class="spinner"></div>
+        <p>Loading company details...</p>
+      </div>
+    </div>
+    <div class="company-hiring" id="companyHiring" hidden></div>
+  </section>
+
+  <!-- ========== TABS ========== -->
+  <section class="container">
+    <div class="tabs-container" id="tabsContainer" style="display:none;">
+      <nav class="tabs-nav">
+        <button class="tab-btn active" data-tab="overview">📋 Overview</button>
+        <button class="tab-btn" data-tab="roles">💼 Roles & Salaries</button>
+        <button class="tab-btn" data-tab="test-pattern">📝 Test Pattern</button>
+        <button class="tab-btn" data-tab="practice">🎯 Practice Questions</button>
+      </nav>
+
+      <!-- Tab: Overview -->
+      <div class="tab-panel active" id="tab-overview">
+        <div class="info-grid">
+          <div class="info-main" id="overviewContent">
+            <!-- Populated by JS -->
+          </div>
+          <aside class="info-sidebar" id="overviewSidebar">
+            <!-- Populated by JS, including the reserved sidebar ad slot. -->
+          </aside>
+        </div>
+      </div>
+
+      <!-- Tab: Roles & Salaries -->
+      <div class="tab-panel" id="tab-roles">
+        <div id="rolesContent">
+          <h2 style="font-size:1.35rem;font-weight:800;margin-bottom:var(--space-xs);">Hiring Job Roles & Salary Benchmarks</h2>
+          <p class="text-muted mb-lg">Select a specific job role below to review required skills, compensation ranges, interview rounds, and launch targeted preparation.</p>
+          <div class="role-cards-grid" id="rolesGrid">
+            <!-- Populated by JS -->
+          </div>
+          <div class="ad-slot ad-slot-inline" id="ad-company-roles-inline" data-ad-slot="company-roles-inline" data-ad-trigger="after-role-grid" aria-label="Advertisement"></div>
+        </div>
+      </div>
+
+      <!-- Tab: Test Pattern -->
+      <div class="tab-panel" id="tab-test-pattern">
+        <div id="testPatternContent">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Tab: Practice Questions -->
+      <div class="tab-panel" id="tab-practice">
+        <!-- Level Selector for Practice -->
+        <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--space-lg);margin-bottom:var(--space-xl);">
+          <h3 style="font-size:1.1rem;font-weight:800;margin-bottom:var(--space-xs);">Select Preparation Difficulty (Beginner to Legend)</h3>
+          <p class="text-xs text-muted mb-md">Choose your current readiness level to calibrate question complexity:</p>
+          <div class="level-selector-bar" id="practiceLevelSelector">
+            <button class="level-pill active" data-practice-level="">All 4 Levels</button>
+            <button class="level-pill" data-practice-level="Beginner">🌱 Beginner (Foundational)</button>
+            <button class="level-pill" data-practice-level="Intermediate">⚡ Intermediate (Placement Standard)</button>
+            <button class="level-pill" data-practice-level="Advanced">⚔️ Advanced (Complex DSA / Design)</button>
+            <button class="level-pill pill-legend" data-practice-level="Legend">👑 Legend (FAANG Extreme)</button>
+          </div>
+        </div>
+
+        <h2 style="font-size:1.25rem;font-weight:700;margin-bottom:var(--space-md);">Choose a Category</h2>
+        <p class="text-muted mb-lg">Select a question category below, or take the full test with all 50 questions.</p>
+        <div class="category-grid" id="categoryGrid">
+          <!-- Populated by JS -->
+        </div>
+        <div class="text-center">
+          <a href="quiz.html?company=tcs&category=all" class="start-all-btn" id="startAllBtn">
+            🚀 Start Full Test (50 Questions)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEXT STEPS ========== -->
+  <section class="container" style="padding-bottom: var(--space-xl);">
+    <div class="next-steps" id="nextSteps" style="display:none;">
+      <h3>🔥 Prepare for More Companies</h3>
+      <div class="next-steps-grid" id="relatedCompanies">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+    <div style="margin-top: var(--space-xl); padding-top: var(--space-md); border-top: 1px solid var(--color-border); text-align: center;">
+      <p style="font-size: 0.8rem; color: var(--color-text-muted); margin: 0 auto; max-width: 820px; line-height: 1.6;">
+        PrepWise is an independent educational platform. Company names and logos are trademarks of their respective owners and used solely for nominative identification.
+      </p>
+    </div>
+  </section>
+
+  <div class="ad-slot ad-slot-sticky ad-slot-sticky-desktop" id="ad-sticky-bottom-desktop" data-ad-slot="sticky-bottom-desktop" data-ad-trigger="after-page-load" data-ad-dismissible="true" aria-label="Advertisement">
+    <button class="ad-slot-close" type="button" aria-label="Close advertisement" hidden>×</button>
+  </div>
+  <div class="ad-slot ad-slot-sticky ad-slot-sticky-mobile" id="ad-sticky-bottom-mobile" data-ad-slot="sticky-bottom-mobile" data-ad-trigger="after-page-load" data-ad-dismissible="true" aria-label="Advertisement">
+    <button class="ad-slot-close" type="button" aria-label="Close advertisement" hidden>×</button>
+  </div>
+
+  <div class="ad-slot ad-slot-overlay" id="ad-interstitial" data-ad-slot="interstitial" data-ad-trigger="future-page-transition" data-ad-dismissible="true" role="dialog" aria-modal="true" aria-label="Advertisement" hidden>
+    <button class="ad-slot-close" type="button" aria-label="Close advertisement" hidden>×</button>
+  </div>
+  <div class="ad-slot ad-slot-overlay" id="ad-exit-intent" data-ad-slot="exit-intent" data-ad-trigger="future-exit-intent" data-ad-dismissible="true" role="dialog" aria-modal="true" aria-label="Advertisement" hidden>
+    <button class="ad-slot-close" type="button" aria-label="Close advertisement" hidden>×</button>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>PrepWise</h3>
+          <p>Free, instant-access interview preparation for engineering and science graduates worldwide.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Companies</h4>
+          <a href="company.html?id=tcs">TCS</a>
+          <a href="company.html?id=infosys">Infosys</a>
+          <a href="company.html?id=google">Google</a>
+          <a href="company.html?id=microsoft">Microsoft</a>
+          <a href="company.html?id=amazon">Amazon</a>
+        </div>
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <a href="#categoryGrid">Quantitative Aptitude</a>
+          <a href="#categoryGrid">Logical Reasoning</a>
+          <a href="#categoryGrid">Verbal Ability</a>
+          <a href="#categoryGrid">Technical</a>
+        </div>
+        <div class="footer-links">
+          <h4>Trust &amp; Legal</h4>
+          <a href="about.html">About PrepWise</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="disclaimer.html">Disclaimer</a>
+          <button type="button" class="open-consent-preferences" id="openConsentPreferences" style="background:none; border:none; color:inherit; padding:0; font:inherit; cursor:pointer; text-align:left;">Cookie Settings</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 PrepWise. Independent educational placement platform.</span>
+        <span>Made with ❤️ for students and job seekers everywhere.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/public-config.js?v=2.4"></script>
+  <script src="js/consent.js?v=2.5"></script>
+  <script src="js/analytics.js?v=2.4"></script>
+  <script src="js/ad-registry.js?v=2.4"></script>
+  <script src="js/ad-loader.js?v=2.4"></script>
+  <script src="js/adsterra-config.js?v=2.4"></script>
+  <script src="js/adsterra-provider.js?v=2.4"></script>
+  <script src="js/services/contentSource.js?v=1.0"></script>
+  <script src="js/company.js?v=2.4"></script>
+  <script src="js/news.js?v=2.4"></script>
+  <!-- Deferred: they run after the page (and student.js) have loaded. -->
+  <script src="js/services/opportunities.js?v=1.0" defer></script>
+  <script src="js/company-hiring.js?v=1.0" defer></script>
+  <script src="js/student.js?v=1.0"></script>
+</body>
+</html>
